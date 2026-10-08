@@ -1,0 +1,1460 @@
+[
+ {
+  "community_code": "EAG",
+  "community_name": "EAGLE RIDGE",
+  "total_pop_household": "260.0"
+ },
+ {
+  "community_code": "SHI",
+  "community_name": "SHEPARD INDUSTRIAL",
+  "total_pop_household": "265.0"
+ },
+ {
+  "community_code": "MAF",
+  "community_name": "MAYFAIR",
+  "total_pop_household": "410.0"
+ },
+ {
+  "community_code": "SSW",
+  "community_name": "SCARBORO/ SUNALTA WEST",
+  "total_pop_household": "465.0"
+ },
+ {
+  "community_code": "ROX",
+  "community_name": "ROXBORO",
+  "total_pop_household": "415.0"
+ },
+ {
+  "community_code": "KEL",
+  "community_name": "KELVIN GROVE",
+  "total_pop_household": "1805.0"
+ },
+ {
+  "community_code": "RMT",
+  "community_name": "ROSEMONT",
+  "total_pop_household": "1155.0"
+ },
+ {
+  "community_code": "QPK",
+  "community_name": "QUEENS PARK VILLAGE",
+  "total_pop_household": "375.0"
+ },
+ {
+  "community_code": "HIW",
+  "community_name": "HIGHWOOD",
+  "total_pop_household": "2205.0"
+ },
+ {
+  "community_code": "ERL",
+  "community_name": "ERLTON",
+  "total_pop_household": "1280.0"
+ },
+ {
+  "community_code": "CAR",
+  "community_name": "CARRINGTON",
+  "total_pop_household": "2750.0"
+ },
+ {
+  "community_code": "NOL",
+  "community_name": "NOLAN HILL",
+  "total_pop_household": "8755.0"
+ },
+ {
+  "community_code": "TUX",
+  "community_name": "TUXEDO PARK",
+  "total_pop_household": "5165.0"
+ },
+ {
+  "community_code": "BLM",
+  "community_name": "BELMONT",
+  "total_pop_household": "800.0"
+ },
+ {
+  "community_code": "MAN",
+  "community_name": "MANCHESTER",
+  "total_pop_household": "950.0"
+ },
+ {
+  "community_code": "EVN",
+  "community_name": "EVANSTON",
+  "total_pop_household": "18710.0"
+ },
+ {
+  "community_code": "SHW",
+  "community_name": "SHERWOOD",
+  "total_pop_household": "6520.0"
+ },
+ {
+  "community_code": "SKR",
+  "community_name": "SKYVIEW RANCH",
+  "total_pop_household": "12870.0"
+ },
+ {
+  "community_code": "WAL",
+  "community_name": "WALDEN",
+  "total_pop_household": "7650.0"
+ },
+ {
+  "community_code": "LIV",
+  "community_name": "LIVINGSTON",
+  "total_pop_household": "3985.0"
+ },
+ {
+  "community_code": "COR",
+  "community_name": "CORAL SPRINGS",
+  "total_pop_household": "5610.0"
+ },
+ {
+  "community_code": "SSD",
+  "community_name": "SUNNYSIDE",
+  "total_pop_household": "4000.0"
+ },
+ {
+  "community_code": "CIT",
+  "community_name": "CITADEL",
+  "total_pop_household": "10180.0"
+ },
+ {
+  "community_code": "BLN",
+  "community_name": "BELTLINE",
+  "total_pop_household": "25880.0"
+ },
+ {
+  "community_code": "MCK",
+  "community_name": "MCKENZIE LAKE",
+  "total_pop_household": "13290.0"
+ },
+ {
+  "community_code": "CGR",
+  "community_name": "COUGAR RIDGE",
+  "total_pop_household": "7150.0"
+ },
+ {
+  "community_code": "REN",
+  "community_name": "RENFREW",
+  "total_pop_household": "6580.0"
+ },
+ {
+  "community_code": "CRE",
+  "community_name": "CRESCENT HEIGHTS",
+  "total_pop_household": "6240.0"
+ },
+ {
+  "community_code": "TAR",
+  "community_name": "TARADALE",
+  "total_pop_household": "17630.0"
+ },
+ {
+  "community_code": "CAS",
+  "community_name": "CASTLERIDGE",
+  "total_pop_household": "6130.0"
+ },
+ {
+  "community_code": "CRM",
+  "community_name": "CRESTMONT",
+  "total_pop_household": "2275.0"
+ },
+ {
+  "community_code": "LMR",
+  "community_name": "LOWER MOUNT ROYAL",
+  "total_pop_household": "2990.0"
+ },
+ {
+  "community_code": "MPK",
+  "community_name": "MARLBOROUGH PARK",
+  "total_pop_household": "8290.0"
+ },
+ {
+  "community_code": "SAD",
+  "community_name": "SADDLE RIDGE",
+  "total_pop_household": "24365.0"
+ },
+ {
+  "community_code": "MRT",
+  "community_name": "MARTINDALE",
+  "total_pop_household": "14540.0"
+ },
+ {
+  "community_code": "WGT",
+  "community_name": "WESTGATE",
+  "total_pop_household": "3225.0"
+ },
+ {
+  "community_code": "CUR",
+  "community_name": "CURRIE BARRACKS",
+  "total_pop_household": "1275.0"
+ },
+ {
+  "community_code": "BNF",
+  "community_name": "BANFF TRAIL",
+  "total_pop_household": "3805.0"
+ },
+ {
+  "community_code": "CRA",
+  "community_name": "CRANSTON",
+  "total_pop_household": "20850.0"
+ },
+ {
+  "community_code": "ERI",
+  "community_name": "ERIN WOODS",
+  "total_pop_household": "6790.0"
+ },
+ {
+  "community_code": "PKH",
+  "community_name": "PARKHILL",
+  "total_pop_household": "1770.0"
+ },
+ {
+  "community_code": "BOW",
+  "community_name": "BOWNESS",
+  "total_pop_household": "10770.0"
+ },
+ {
+  "community_code": "FLN",
+  "community_name": "FOREST LAWN",
+  "total_pop_household": "7230.0"
+ },
+ {
+  "community_code": "KIN",
+  "community_name": "KINGSLAND",
+  "total_pop_household": "4900.0"
+ },
+ {
+  "community_code": "RAM",
+  "community_name": "RAMSAY",
+  "total_pop_household": "2155.0"
+ },
+ {
+  "community_code": "TEM",
+  "community_name": "TEMPLE",
+  "total_pop_household": "10525.0"
+ },
+ {
+  "community_code": "SHS",
+  "community_name": "SHAWNEE SLOPES",
+  "total_pop_household": "2020.0"
+ },
+ {
+  "community_code": "CAM",
+  "community_name": "CAMBRIAN HEIGHTS",
+  "total_pop_household": "2000.0"
+ },
+ {
+  "community_code": "CED",
+  "community_name": "CEDARBRAE",
+  "total_pop_household": "5935.0"
+ },
+ {
+  "community_code": "RIV",
+  "community_name": "RIVERBEND",
+  "total_pop_household": "9205.0"
+ },
+ {
+  "community_code": "ROY",
+  "community_name": "ROYAL OAK",
+  "total_pop_household": "11580.0"
+ },
+ {
+  "community_code": "FAI",
+  "community_name": "FAIRVIEW",
+  "total_pop_household": "3675.0"
+ },
+ {
+  "community_code": "CLI",
+  "community_name": "CLIFF BUNGALOW",
+  "total_pop_household": "1805.0"
+ },
+ {
+  "community_code": "DIS",
+  "community_name": "DISCOVERY RIDGE",
+  "total_pop_household": "4330.0"
+ },
+ {
+  "community_code": "UNI",
+  "community_name": "UNIVERSITY HEIGHTS",
+  "total_pop_household": "2965.0"
+ },
+ {
+  "community_code": "BED",
+  "community_name": "BEDDINGTON HEIGHTS",
+  "total_pop_household": "11295.0"
+ },
+ {
+  "community_code": "QLD",
+  "community_name": "QUEENSLAND",
+  "total_pop_household": "4585.0"
+ },
+ {
+  "community_code": "GAW",
+  "community_name": "GARRISON WOODS",
+  "total_pop_household": "2860.0"
+ },
+ {
+  "community_code": "BRT",
+  "community_name": "BRITANNIA",
+  "total_pop_household": "765.0"
+ },
+ {
+  "community_code": "PIN",
+  "community_name": "PINERIDGE",
+  "total_pop_household": "9850.0"
+ },
+ {
+  "community_code": "PEN",
+  "community_name": "PENBROOKE MEADOWS",
+  "total_pop_household": "8235.0"
+ },
+ {
+  "community_code": "MAC",
+  "community_name": "MACEWAN GLEN",
+  "total_pop_household": "4740.0"
+ },
+ {
+  "community_code": "NGM",
+  "community_name": "NORTH GLENMORE PARK",
+  "total_pop_household": "2435.0"
+ },
+ {
+  "community_code": "WBN",
+  "community_name": "WOODBINE",
+  "total_pop_household": "8745.0"
+ },
+ {
+  "community_code": "RUN",
+  "community_name": "RUNDLE",
+  "total_pop_household": "10545.0"
+ },
+ {
+  "community_code": "DNC",
+  "community_name": "DOWNTOWN COMMERCIAL CORE",
+  "total_pop_household": "8225.0"
+ },
+ {
+  "community_code": "CHW",
+  "community_name": "CHARLESWOOD",
+  "total_pop_household": "3595.0"
+ },
+ {
+  "community_code": "YKV",
+  "community_name": "YORKVILLE",
+  "total_pop_household": "715.0"
+ },
+ {
+  "community_code": "BRA",
+  "community_name": "BRAESIDE",
+  "total_pop_household": "5700.0"
+ },
+ {
+  "community_code": "SDC",
+  "community_name": "SUNDANCE",
+  "total_pop_household": "9590.0"
+ },
+ {
+  "community_code": "RUT",
+  "community_name": "RUTLAND PARK",
+  "total_pop_household": "2140.0"
+ },
+ {
+  "community_code": "DNW",
+  "community_name": "DOWNTOWN WEST END",
+  "total_pop_household": "2825.0"
+ },
+ {
+  "community_code": "HOU",
+  "community_name": "HOUNSFIELD HEIGHTS/BRIAR HILL",
+  "total_pop_household": "2470.0"
+ },
+ {
+  "community_code": "GRE",
+  "community_name": "GREENWOOD/GREENBRIAR",
+  "total_pop_household": "1055.0"
+ },
+ {
+  "community_code": "COU",
+  "community_name": "COUNTRY HILLS",
+  "total_pop_household": "3660.0"
+ },
+ {
+  "community_code": "OGD",
+  "community_name": "OGDEN",
+  "total_pop_household": "8315.0"
+ },
+ {
+  "community_code": "SCE",
+  "community_name": "SCENIC ACRES",
+  "total_pop_household": "7850.0"
+ },
+ {
+  "community_code": "SAN",
+  "community_name": "SANDSTONE VALLEY",
+  "total_pop_household": "5795.0"
+ },
+ {
+  "community_code": "DIA",
+  "community_name": "DIAMOND COVE",
+  "total_pop_household": "625.0"
+ },
+ {
+  "community_code": "MRL",
+  "community_name": "MARLBOROUGH",
+  "total_pop_household": "8910.0"
+ },
+ {
+  "community_code": "UMR",
+  "community_name": "UPPER MOUNT ROYAL",
+  "total_pop_household": "2735.0"
+ },
+ {
+  "community_code": "RED",
+  "community_name": "RED CARPET",
+  "total_pop_household": "1745.0"
+ },
+ {
+  "community_code": "WLD",
+  "community_name": "WILDWOOD",
+  "total_pop_household": "2765.0"
+ },
+ {
+  "community_code": "COA",
+  "community_name": "COACH HILL",
+  "total_pop_household": "3275.0"
+ },
+ {
+  "community_code": "VAL",
+  "community_name": "VALLEY RIDGE",
+  "total_pop_household": "5365.0"
+ },
+ {
+  "community_code": "MOP",
+  "community_name": "MOUNT PLEASANT",
+  "total_pop_household": "6325.0"
+ },
+ {
+  "community_code": "VAR",
+  "community_name": "VARSITY",
+  "total_pop_household": "12040.0"
+ },
+ {
+  "community_code": "HAM",
+  "community_name": "HAMPTONS",
+  "total_pop_household": "7360.0"
+ },
+ {
+  "community_code": "DAL",
+  "community_name": "DALHOUSIE",
+  "total_pop_household": "8530.0"
+ },
+ {
+  "community_code": "SIG",
+  "community_name": "SIGNAL HILL",
+  "total_pop_household": "13000.0"
+ },
+ {
+  "community_code": "MPL",
+  "community_name": "MAPLE RIDGE",
+  "total_pop_household": "1830.0"
+ },
+ {
+  "community_code": "PAT",
+  "community_name": "PATTERSON",
+  "total_pop_household": "4145.0"
+ },
+ {
+  "community_code": "OAK",
+  "community_name": "OAKRIDGE",
+  "total_pop_household": "5620.0"
+ },
+ {
+  "community_code": "BYV",
+  "community_name": "BAYVIEW",
+  "total_pop_household": "670.0"
+ },
+ {
+  "community_code": "NHU",
+  "community_name": "NORTH HAVEN UPPER",
+  "total_pop_household": "640.0"
+ },
+ {
+  "community_code": "CHR",
+  "community_name": "CHRISTIE PARK",
+  "total_pop_household": "1880.0"
+ },
+ {
+  "community_code": "BNK",
+  "community_name": "BANKVIEW",
+  "total_pop_household": "5125.0"
+ },
+ {
+  "community_code": "EAU",
+  "community_name": "EAU CLAIRE",
+  "total_pop_household": "1875.0"
+ },
+ {
+  "community_code": "PKL",
+  "community_name": "PARKLAND",
+  "total_pop_household": "3430.0"
+ },
+ {
+  "community_code": "WOO",
+  "community_name": "WOODLANDS",
+  "total_pop_household": "5830.0"
+ },
+ {
+  "community_code": "RID",
+  "community_name": "RIDEAU PARK",
+  "total_pop_household": "675.0"
+ },
+ {
+  "community_code": "FPK",
+  "community_name": "FISH CREEK PARK",
+  "total_pop_household": "430.0"
+ },
+ {
+  "community_code": "DOV",
+  "community_name": "DOVER",
+  "total_pop_household": "10795.0"
+ },
+ {
+  "community_code": "SOM",
+  "community_name": "SOMERSET",
+  "total_pop_household": "8320.0"
+ },
+ {
+  "community_code": "SGH",
+  "community_name": "SAGE HILL",
+  "total_pop_household": "9345.0"
+ },
+ {
+  "community_code": "HPK",
+  "community_name": "HIGHLAND PARK",
+  "total_pop_household": "4105.0"
+ },
+ {
+  "community_code": "PKD",
+  "community_name": "PARKDALE",
+  "total_pop_household": "2300.0"
+ },
+ {
+  "community_code": "POI",
+  "community_name": "POINT MCKAY",
+  "total_pop_household": "1330.0"
+ },
+ {
+  "community_code": "SCA",
+  "community_name": "SCARBORO",
+  "total_pop_household": "1010.0"
+ },
+ {
+  "community_code": "SPR",
+  "community_name": "SPRUCE CLIFF",
+  "total_pop_household": "4195.0"
+ },
+ {
+  "community_code": "AUB",
+  "community_name": "AUBURN BAY",
+  "total_pop_household": "18090.0"
+ },
+ {
+  "community_code": "ROC",
+  "community_name": "ROCKY RIDGE",
+  "total_pop_household": "8195.0"
+ },
+ {
+  "community_code": "MCT",
+  "community_name": "MCKENZIE TOWNE",
+  "total_pop_household": "17505.0"
+ },
+ {
+  "community_code": "MEA",
+  "community_name": "MEADOWLARK PARK",
+  "total_pop_household": "610.0"
+ },
+ {
+  "community_code": "SVO",
+  "community_name": "SILVERADO",
+  "total_pop_household": "7975.0"
+ },
+ {
+  "community_code": "SOC",
+  "community_name": "SOUTH CALGARY",
+  "total_pop_household": "4540.0"
+ },
+ {
+  "community_code": "PAL",
+  "community_name": "PALLISER",
+  "total_pop_household": "3285.0"
+ },
+ {
+  "community_code": "ABB",
+  "community_name": "ABBEYDALE",
+  "total_pop_household": "5925.0"
+ },
+ {
+  "community_code": "BRE",
+  "community_name": "BRENTWOOD",
+  "total_pop_household": "7410.0"
+ },
+ {
+  "community_code": "DNE",
+  "community_name": "DOWNTOWN EAST VILLAGE",
+  "total_pop_household": "3140.0"
+ },
+ {
+  "community_code": "RDL",
+  "community_name": "ROSEDALE",
+  "total_pop_household": "1495.0"
+ },
+ {
+  "community_code": "KCA",
+  "community_name": "KINCORA",
+  "total_pop_household": "7030.0"
+ },
+ {
+  "community_code": "HAW",
+  "community_name": "HAWKWOOD",
+  "total_pop_household": "9115.0"
+ },
+ {
+  "community_code": "WHL",
+  "community_name": "WEST HILLHURST",
+  "total_pop_household": "6635.0"
+ },
+ {
+  "community_code": "BEL",
+  "community_name": "BEL-AIRE",
+  "total_pop_household": "400.0"
+ },
+ {
+  "community_code": "EVE",
+  "community_name": "EVERGREEN",
+  "total_pop_household": "20780.0"
+ },
+ {
+  "community_code": "BDO",
+  "community_name": "BONAVISTA DOWNS",
+  "total_pop_household": "830.0"
+ },
+ {
+  "community_code": "HAR",
+  "community_name": "HARVEST HILLS",
+  "total_pop_household": "7805.0"
+ },
+ {
+  "community_code": "GDL",
+  "community_name": "GLENDALE",
+  "total_pop_household": "2715.0"
+ },
+ {
+  "community_code": "ASP",
+  "community_name": "ASPEN WOODS",
+  "total_pop_household": "9435.0"
+ },
+ {
+  "community_code": "SNA",
+  "community_name": "SUNALTA",
+  "total_pop_household": "3090.0"
+ },
+ {
+  "community_code": "ARB",
+  "community_name": "ARBOUR LAKE",
+  "total_pop_household": "10335.0"
+ },
+ {
+  "community_code": "CSC",
+  "community_name": "CITYSCAPE",
+  "total_pop_household": "5085.0"
+ },
+ {
+  "community_code": "ALT",
+  "community_name": "ALTADORE",
+  "total_pop_household": "7290.0"
+ },
+ {
+  "community_code": "THO",
+  "community_name": "THORNCLIFFE",
+  "total_pop_household": "8695.0"
+ },
+ {
+  "community_code": "MON",
+  "community_name": "MONTGOMERY",
+  "total_pop_household": "4175.0"
+ },
+ {
+  "community_code": "SET",
+  "community_name": "SETON",
+  "total_pop_household": "3590.0"
+ },
+ {
+  "community_code": "UND",
+  "community_name": "UNIVERSITY DISTRICT",
+  "total_pop_household": "960.0"
+ },
+ {
+  "community_code": "CAP",
+  "community_name": "CAPITOL HILL",
+  "total_pop_household": "4670.0"
+ },
+ {
+  "community_code": "APP",
+  "community_name": "APPLEWOOD PARK",
+  "total_pop_household": "6830.0"
+ },
+ {
+  "community_code": "SOV",
+  "community_name": "SOUTHVIEW",
+  "total_pop_household": "1550.0"
+ },
+ {
+  "community_code": "MOR",
+  "community_name": "MONTEREY PARK",
+  "total_pop_household": "10475.0"
+ },
+ {
+  "community_code": "WSP",
+  "community_name": "WEST SPRINGS",
+  "total_pop_household": "11560.0"
+ },
+ {
+  "community_code": "RIC",
+  "community_name": "RICHMOND",
+  "total_pop_household": "5250.0"
+ },
+ {
+  "community_code": "DDG",
+  "community_name": "DOUGLASDALE/GLEN",
+  "total_pop_household": "12920.0"
+ },
+ {
+  "community_code": "NEB",
+  "community_name": "NEW BRIGHTON",
+  "total_pop_household": "12885.0"
+ },
+ {
+  "community_code": "STA",
+  "community_name": "ST. ANDREWS HEIGHTS",
+  "total_pop_household": "1345.0"
+ },
+ {
+  "community_code": "DRN",
+  "community_name": "DEER RUN",
+  "total_pop_household": "4910.0"
+ },
+ {
+  "community_code": "CNS",
+  "community_name": "CORNERSTONE",
+  "total_pop_household": "6190.0"
+ },
+ {
+  "community_code": "FAL",
+  "community_name": "FALCONRIDGE",
+  "total_pop_household": "10325.0"
+ },
+ {
+  "community_code": "CHV",
+  "community_name": "COUNTRY HILLS VILLAGE",
+  "total_pop_household": "2480.0"
+ },
+ {
+  "community_code": "HAY",
+  "community_name": "HAYSBORO",
+  "total_pop_household": "6960.0"
+ },
+ {
+  "community_code": "GAG",
+  "community_name": "GARRISON GREEN",
+  "total_pop_household": "1680.0"
+ },
+ {
+  "community_code": "SHG",
+  "community_name": "SHAGANAPPI",
+  "total_pop_household": "1765.0"
+ },
+ {
+  "community_code": "LKV",
+  "community_name": "LAKEVIEW",
+  "total_pop_household": "5640.0"
+ },
+ {
+  "community_code": "PCK",
+  "community_name": "PINE CREEK",
+  "total_pop_household": "245.0"
+ },
+ {
+  "community_code": "GBK",
+  "community_name": "GLENBROOK",
+  "total_pop_household": "7240.0"
+ },
+ {
+  "community_code": "EYA",
+  "community_name": "ELBOYA",
+  "total_pop_household": "1835.0"
+ },
+ {
+  "community_code": "COL",
+  "community_name": "COLLINGWOOD",
+  "total_pop_household": "2290.0"
+ },
+ {
+  "community_code": "LKB",
+  "community_name": "LAKE BONAVISTA",
+  "total_pop_household": "10145.0"
+ },
+ {
+  "community_code": "MLR",
+  "community_name": "MILLRISE",
+  "total_pop_household": "6655.0"
+ },
+ {
+  "community_code": "MAH",
+  "community_name": "MAHOGANY",
+  "total_pop_household": "13860.0"
+ },
+ {
+  "community_code": "EPK",
+  "community_name": "ELBOW PARK",
+  "total_pop_household": "3285.0"
+ },
+ {
+  "community_code": "ACA",
+  "community_name": "ACADIA",
+  "total_pop_household": "9915.0"
+ },
+ {
+  "community_code": "ING",
+  "community_name": "INGLEWOOD",
+  "total_pop_household": "4130.0"
+ },
+ {
+  "community_code": "SIL",
+  "community_name": "SILVER SPRINGS",
+  "total_pop_household": "8570.0"
+ },
+ {
+  "community_code": "DRG",
+  "community_name": "DEER RIDGE",
+  "total_pop_household": "3795.0"
+ },
+ {
+  "community_code": "ALB",
+  "community_name": "ALBERT PARK/RADISSON HEIGHTS",
+  "total_pop_household": "6740.0"
+ },
+ {
+  "community_code": "LEG",
+  "community_name": "LEGACY",
+  "total_pop_household": "8000.0"
+ },
+ {
+  "community_code": "GRV",
+  "community_name": "GREENVIEW",
+  "total_pop_household": "2100.0"
+ },
+ {
+  "community_code": "MIS",
+  "community_name": "MISSION",
+  "total_pop_household": "4505.0"
+ },
+ {
+  "community_code": "WND",
+  "community_name": "WINDSOR PARK",
+  "total_pop_household": "4410.0"
+ },
+ {
+  "community_code": "HUN",
+  "community_name": "HUNTINGTON HILLS",
+  "total_pop_household": "13120.0"
+ },
+ {
+  "community_code": "TUS",
+  "community_name": "TUSCANY",
+  "total_pop_household": "19700.0"
+ },
+ {
+  "community_code": "RAN",
+  "community_name": "RANCHLANDS",
+  "total_pop_household": "7490.0"
+ },
+ {
+  "community_code": "WHI",
+  "community_name": "WHITEHORN",
+  "total_pop_household": "11085.0"
+ },
+ {
+  "community_code": "BRI",
+  "community_name": "BRIDLEWOOD",
+  "total_pop_household": "12545.0"
+ },
+ {
+  "community_code": "GLA",
+  "community_name": "GLAMORGAN",
+  "total_pop_household": "6575.0"
+ },
+ {
+  "community_code": "EDG",
+  "community_name": "EDGEMONT",
+  "total_pop_household": "15255.0"
+ },
+ {
+  "community_code": "BRD",
+  "community_name": "BRIDGELAND/RIVERSIDE",
+  "total_pop_household": "6350.0"
+ },
+ {
+  "community_code": "WIL",
+  "community_name": "WILLOW PARK",
+  "total_pop_household": "5090.0"
+ },
+ {
+  "community_code": "WWO",
+  "community_name": "WOLF WILLOW",
+  "total_pop_household": "525.0"
+ },
+ {
+  "community_code": "RSN",
+  "community_name": "REDSTONE",
+  "total_pop_household": "9050.0"
+ },
+ {
+  "community_code": "SPH",
+  "community_name": "SPRINGBANK HILL",
+  "total_pop_household": "9840.0"
+ },
+ {
+  "community_code": "HID",
+  "community_name": "HIDDEN VALLEY",
+  "total_pop_household": "11540.0"
+ },
+ {
+  "community_code": "NHV",
+  "community_name": "NORTH HAVEN",
+  "total_pop_household": "2365.0"
+ },
+ {
+  "community_code": "VIS",
+  "community_name": "VISTA HEIGHTS",
+  "total_pop_household": "2300.0"
+ },
+ {
+  "community_code": "SOW",
+  "community_name": "SOUTHWOOD",
+  "total_pop_household": "6095.0"
+ },
+ {
+  "community_code": "CHA",
+  "community_name": "CHAPARRAL",
+  "total_pop_household": "12500.0"
+ },
+ {
+  "community_code": "HIL",
+  "community_name": "HILLHURST",
+  "total_pop_household": "5475.0"
+ },
+ {
+  "community_code": "STR",
+  "community_name": "STRATHCONA PARK",
+  "total_pop_household": "6830.0"
+ },
+ {
+  "community_code": "PUM",
+  "community_name": "PUMP HILL",
+  "total_pop_household": "1455.0"
+ },
+ {
+  "community_code": "WIN",
+  "community_name": "WINSTON HEIGHTS/MOUNTVIEW",
+  "total_pop_household": "3605.0"
+ },
+ {
+  "community_code": "COV",
+  "community_name": "COVENTRY HILLS",
+  "total_pop_household": "17350.0"
+ },
+ {
+  "community_code": "KIL",
+  "community_name": "KILLARNEY/GLENGARRY",
+  "total_pop_household": "7920.0"
+ },
+ {
+  "community_code": "RCK",
+  "community_name": "ROSSCARROCK",
+  "total_pop_household": "3490.0"
+ },
+ {
+  "community_code": "SHN",
+  "community_name": "SHAWNESSY",
+  "total_pop_household": "9055.0"
+ },
+ {
+  "community_code": "CPF",
+  "community_name": "COPPERFIELD",
+  "total_pop_household": "14095.0"
+ },
+ {
+  "community_code": "PAN",
+  "community_name": "PANORAMA HILLS",
+  "total_pop_household": "25535.0"
+ },
+ {
+  "community_code": "CAN",
+  "community_name": "CANYON MEADOWS",
+  "total_pop_household": "7435.0"
+ },
+ {
+  "community_code": "CHK",
+  "community_name": "CHINOOK PARK",
+  "total_pop_household": "1535.0"
+ },
+ {
+  "community_code": "FHT",
+  "community_name": "FOREST HEIGHTS",
+  "total_pop_household": "5985.0"
+ },
+ {
+  "community_code": "MAL",
+  "community_name": "MAYLAND HEIGHTS",
+  "total_pop_household": "5925.0"
+ },
+ {
+  "community_code": "MID",
+  "community_name": "MIDNAPORE",
+  "total_pop_household": "6480.0"
+ },
+ {
+  "community_code": "LPK",
+  "community_name": "LINCOLN PARK",
+  "total_pop_household": "1590.0"
+ },
+ {
+  "community_code": "CHN",
+  "community_name": "CHINATOWN",
+  "total_pop_household": "2250.0"
+ },
+ {
+  "community_code": "ST2",
+  "community_name": "STONEY 2"
+ },
+ {
+  "community_code": "HUX",
+  "community_name": "HUXLEY"
+ },
+ {
+  "community_code": "GPI",
+  "community_name": "GREAT PLAINS"
+ },
+ {
+  "community_code": "ST4",
+  "community_name": "STONEY 4"
+ },
+ {
+  "community_code": "MNI",
+  "community_name": "MANCHESTER INDUSTRIAL"
+ },
+ {
+  "community_code": "GLR",
+  "community_name": "GLACIER RIDGE"
+ },
+ {
+  "community_code": "RVW",
+  "community_name": "RANGEVIEW"
+ },
+ {
+  "community_code": "13G",
+  "community_name": "13G"
+ },
+ {
+  "community_code": "01K",
+  "community_name": "01K"
+ },
+ {
+  "community_code": "SGL",
+  "community_name": "STONEGATE LANDING"
+ },
+ {
+  "community_code": "HSN",
+  "community_name": "HASKAYNE"
+ },
+ {
+  "community_code": "STD",
+  "community_name": "STARFIELD"
+ },
+ {
+  "community_code": "RRC",
+  "community_name": "RICARDO RANCH"
+ },
+ {
+  "community_code": "ST1",
+  "community_name": "STONEY 1"
+ },
+ {
+  "community_code": "09P",
+  "community_name": "09P"
+ },
+ {
+  "community_code": "09Q",
+  "community_name": "09Q"
+ },
+ {
+  "community_code": "FHI",
+  "community_name": "FOOTHILLS"
+ },
+ {
+  "community_code": "09D",
+  "community_name": "09D"
+ },
+ {
+  "community_code": "06B",
+  "community_name": "06B"
+ },
+ {
+  "community_code": "GTI",
+  "community_name": "GOLDEN TRIANGLE"
+ },
+ {
+  "community_code": "06C",
+  "community_name": "06C"
+ },
+ {
+  "community_code": "05G",
+  "community_name": "05G"
+ },
+ {
+  "community_code": "SKE",
+  "community_name": "SKYLINE EAST"
+ },
+ {
+  "community_code": "09H",
+  "community_name": "09H"
+ },
+ {
+  "community_code": "13N",
+  "community_name": "13N"
+ },
+ {
+  "community_code": "01C",
+  "community_name": "01C"
+ },
+ {
+  "community_code": "13J",
+  "community_name": "13J"
+ },
+ {
+  "community_code": "12K",
+  "community_name": "12K"
+ },
+ {
+  "community_code": "12B",
+  "community_name": "12B"
+ },
+ {
+  "community_code": "GPK",
+  "community_name": "GLENMORE PARK"
+ },
+ {
+  "community_code": "12A",
+  "community_name": "12A"
+ },
+ {
+  "community_code": "NPK",
+  "community_name": "NOSE HILL PARK"
+ },
+ {
+  "community_code": "SKW",
+  "community_name": "SKYLINE WEST"
+ },
+ {
+  "community_code": "10D",
+  "community_name": "10D"
+ },
+ {
+  "community_code": "COP",
+  "community_name": "CANADA OLYMPIC PARK"
+ },
+ {
+  "community_code": "01F",
+  "community_name": "01F"
+ },
+ {
+  "community_code": "GPE",
+  "community_name": "GREAT PLAINS EAST"
+ },
+ {
+  "community_code": "05F",
+  "community_name": "05F"
+ },
+ {
+  "community_code": "EFI",
+  "community_name": "EASTFIELD"
+ },
+ {
+  "community_code": "03W",
+  "community_name": "03W"
+ },
+ {
+  "community_code": "MDH",
+  "community_name": "MEDICINE HILL"
+ },
+ {
+  "community_code": "KSH",
+  "community_name": "KEYSTONE HILLS"
+ },
+ {
+  "community_code": "VAF",
+  "community_name": "VALLEYFIELD"
+ },
+ {
+  "community_code": "NAW",
+  "community_name": "NORTH AIRWAYS"
+ },
+ {
+  "community_code": "MLI",
+  "community_name": "MAYLAND"
+ },
+ {
+  "community_code": "FVI",
+  "community_name": "FAIRVIEW INDUSTRIAL"
+ },
+ {
+  "community_code": "RYV",
+  "community_name": "ROYAL VISTA"
+ },
+ {
+  "community_code": "ST3",
+  "community_name": "STONEY 3"
+ },
+ {
+  "community_code": "MER",
+  "community_name": "MERIDIAN"
+ },
+ {
+  "community_code": "05D",
+  "community_name": "05D"
+ },
+ {
+  "community_code": "FRA",
+  "community_name": "FRANKLIN"
+ },
+ {
+  "community_code": "02C",
+  "community_name": "02C"
+ },
+ {
+  "community_code": "SVR",
+  "community_name": "SYMONS VALLEY RANCH"
+ },
+ {
+  "community_code": "UOC",
+  "community_name": "UNIVERSITY OF CALGARY"
+ },
+ {
+  "community_code": "FLI",
+  "community_name": "FOREST LAWN INDUSTRIAL"
+ },
+ {
+  "community_code": "12J",
+  "community_name": "12J"
+ },
+ {
+  "community_code": "ESH",
+  "community_name": "EAST SHEPARD INDUSTRIAL"
+ },
+ {
+  "community_code": "HSD",
+  "community_name": "HOMESTEAD"
+ },
+ {
+  "community_code": "01H",
+  "community_name": "01H"
+ },
+ {
+  "community_code": "STE",
+  "community_name": "STARFIELD EAST"
+ },
+ {
+  "community_code": "12C",
+  "community_name": "12C"
+ },
+ {
+  "community_code": "10E",
+  "community_name": "10E"
+ },
+ {
+  "community_code": "SAW",
+  "community_name": "SOUTH AIRWAYS"
+ },
+ {
+  "community_code": "WES",
+  "community_name": "WESTWINDS"
+ },
+ {
+  "community_code": "DBC",
+  "community_name": "DEERFOOT BUSINESS CENTRE"
+ },
+ {
+  "community_code": "09O",
+  "community_name": "09O"
+ },
+ {
+  "community_code": "CIA",
+  "community_name": "CALGARY INTERNATIONAL AIRPORT"
+ },
+ {
+  "community_code": "01B",
+  "community_name": "01B"
+ },
+ {
+  "community_code": "THS",
+  "community_name": "TWINHILLS"
+ },
+ {
+  "community_code": "OPH",
+  "community_name": "OSPREY HILL"
+ },
+ {
+  "community_code": "GRI",
+  "community_name": "GREENVIEW INDUSTRIAL PARK"
+ },
+ {
+  "community_code": "OSH",
+  "community_name": "OGDEN SHOPS"
+ },
+ {
+  "community_code": "SUN",
+  "community_name": "SUNRIDGE"
+ },
+ {
+  "community_code": "06A",
+  "community_name": "06A"
+ },
+ {
+  "community_code": "EFV",
+  "community_name": "EAST FAIRVIEW INDUSTRIAL"
+ },
+ {
+  "community_code": "HOR",
+  "community_name": "HORIZON"
+ },
+ {
+  "community_code": "MCI",
+  "community_name": "MCCALL"
+ },
+ {
+  "community_code": "ABP",
+  "community_name": "AURORA BUSINESS PARK"
+ },
+ {
+  "community_code": "SRI",
+  "community_name": "SADDLE RIDGE INDUSTRIAL"
+ },
+ {
+  "community_code": "12L",
+  "community_name": "12L"
+ },
+ {
+  "community_code": "13I",
+  "community_name": "13I"
+ },
+ {
+  "community_code": "PEG",
+  "community_name": "PEGASUS"
+ },
+ {
+  "community_code": "LEB",
+  "community_name": "LEWISBURG"
+ },
+ {
+  "community_code": "02E",
+  "community_name": "02E"
+ },
+ {
+  "community_code": "13C",
+  "community_name": "13C"
+ },
+ {
+  "community_code": "13A",
+  "community_name": "13A"
+ },
+ {
+  "community_code": "02K",
+  "community_name": "02K"
+ },
+ {
+  "community_code": "13F",
+  "community_name": "13F"
+ },
+ {
+  "community_code": "02B",
+  "community_name": "02B"
+ },
+ {
+  "community_code": "13E",
+  "community_name": "13E"
+ },
+ {
+  "community_code": "MRN",
+  "community_name": "MORAINE"
+ },
+ {
+  "community_code": "GBP",
+  "community_name": "GLENDEER BUSINESS PARK"
+ },
+ {
+  "community_code": "HIF",
+  "community_name": "HIGHFIELD"
+ },
+ {
+  "community_code": "13M",
+  "community_name": "13M"
+ },
+ {
+  "community_code": "BUR",
+  "community_name": "BURNS INDUSTRIAL"
+ },
+ {
+  "community_code": "S23",
+  "community_name": "SECTION 23"
+ },
+ {
+  "community_code": "ABR",
+  "community_name": "AMBLERIDGE"
+ },
+ {
+  "community_code": "HKS",
+  "community_name": "HOTCHKISS"
+ },
+ {
+  "community_code": "05E",
+  "community_name": "05E"
+ },
+ {
+  "community_code": "13H",
+  "community_name": "13H"
+ },
+ {
+  "community_code": "02F",
+  "community_name": "02F"
+ },
+ {
+  "community_code": "SFH",
+  "community_name": "SOUTH FOOTHILLS"
+ },
+ {
+  "community_code": "BVD",
+  "community_name": "BELVEDERE"
+ },
+ {
+  "community_code": "11B",
+  "community_name": "11B"
+ },
+ {
+  "community_code": "AYB",
+  "community_name": "ALYTH/BONNYBROOK"
+ },
+ {
+  "community_code": "ALP",
+  "community_name": "ALPINE PARK"
+ },
+ {
+  "community_code": "02L",
+  "community_name": "02L"
+ }
+]

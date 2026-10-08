@@ -1,0 +1,11 @@
+# Python virtual environment and caches (never commit these)
+Person_A/code/.venv/
+.venv/
+__pycache__/
+*.pyc
+setup_log.txt
+
+# Windows / editor noise
+Thumbs.db
+desktop.ini
+.vscode/
