@@ -14,7 +14,7 @@ This file implements the blueprint's Day-1 risk fix: everyone agrees on the key 
 | Owner | File | Rows | Notes |
 |---|---|---|---|
 | A | `handoff/restaurants_base.csv` | 2,639 restaurants, cafés and fast-food places | Master list. Everyone joins to this. |
-| A | `handoff/scrape_candidates.csv` | 1,166 with a website | Input for B's sample. Includes `neighborhood_id`, `nbhd_income_quartile`, `website_host`, `platform_site`. |
+| A | `handoff/scrape_candidates.csv` | 1,166 with a website | Input for B's sample. Includes `neighborhood_id`, `nbhd_income_quartile`, `website_host`, `platform_site`, plus the raw OSM tags B asked for: `cuisine`, `diet:vegan`, `diet:halal`, `diet:gluten_free`, `brand` (exact OSM values; blank = not tagged, never "no"). |
 | A | `handoff/neighborhoods.csv` / `.gpkg` | 313 City communities | Demographics plus the neighbourhood summary. |
 | B | `B_html_menus.csv` | one per scraped restaurant | Menu fields below, with `menu_source = "html"`. |
 | C | `C_pdf_menus.csv` | one per restaurant with a PDF menu | Menu fields below, with `menu_source = "pdf"`. |

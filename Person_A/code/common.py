@@ -40,7 +40,7 @@ for _d in (RAW, INTERIM, LOGS, HANDOFF, OUTPUTS, FIGURES):
 # --------------------------------------------------------------------------
 # Constants
 # --------------------------------------------------------------------------
-CONTACT_EMAIL = "your-group-email@mtroyal.ca"     # <- put a group e-mail here
+CONTACT_EMAIL = "phayd934@mtroyal.ca"
 USER_AGENT = (f"DATA3463-StudentProject/1.0 (Mount Royal University course project; "
               f"educational use; contact: {CONTACT_EMAIL})")
 

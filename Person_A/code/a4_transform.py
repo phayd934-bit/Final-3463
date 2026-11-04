@@ -129,8 +129,13 @@ def main(integrated: str | None):
         summary.to_csv(HANDOFF / "neighborhoods.csv", index=False)
         write_gpkg(summary, HANDOFF / "neighborhoods.gpkg")
         quart = summary.set_index("neighborhood_id")["nbhd_income_quartile"]
+        # Raw OSM tags B asked for (Oct 14): exact OSM column names, blanks left blank
+        osm_raw = {"cuisine_raw": "cuisine", "osm_diet_vegan": "diet:vegan",
+                   "osm_diet_halal": "diet:halal", "osm_diet_gluten_free": "diet:gluten_free",
+                   "brand": "brand"}
         cand = base[base["website"].notna()][["restaurant_id", "name", "website", "amenity_type",
-                                              "is_chain", "neighborhood_id", "neighborhood_name"]].copy()
+                                              "is_chain", "neighborhood_id", "neighborhood_name"]
+                                             + list(osm_raw)].rename(columns=osm_raw).copy()
         cand["nbhd_income_quartile"] = cand["neighborhood_id"].map(quart)
         # Flag links that point at platforms whose terms forbid scraping, so B can skip them
         host = cand["website"].str.extract(r"https?://(?:www\.)?([^/]+)", expand=False).str.lower()
