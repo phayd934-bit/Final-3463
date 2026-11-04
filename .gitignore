@@ -15,3 +15,4 @@ Person_B/menu_scraper/data/*
 !Person_B/menu_scraper/data/scrape_candidates.csv
 Person_B/menu_scraper/logs/
 .idea/
+.DS_store
