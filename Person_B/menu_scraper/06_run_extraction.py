@@ -21,7 +21,8 @@ for r in log.itertuples():
     if not (home or menu):
         continue
     main_html = menu or home
-    for it in parse_items(page_lines(main_html)):
+    # prices without a $ are only trusted on a menu page, never the home page
+    for it in parse_items(page_lines(main_html), allow_bare=menu is not None):
         items_out.append({"restaurant_id": r.restaurant_id, **it})
     full_text = " ".join(" ".join(page_lines(h)) for h in (menu, home) if h)
     flags_out.append({"restaurant_id": r.restaurant_id, **dietary_flags(full_text),
