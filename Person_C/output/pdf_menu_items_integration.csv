@@ -1,0 +1,88 @@
+restaurant_id,restaurant_name,item_name,price,filename,page_number,source_url,found_date,menu_source,vegan_keyword,vegetarian_keyword,halal_keyword,gluten_free_keyword,high_protein_keyword,validation_status
+node/5828001785,Blue Star Diner,Classic Breakfast,18.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,smoked salMon & avoCado,25.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Triple Double,25.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Bacon & grilleD ToMato,22.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Breakfast pouTine,22.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Croque Madame,22.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Bsd Breakfast saMmy,19.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,musHRoom & three cheese,21.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Huevos RancHeros,22.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,kiDs BReakfasT,12.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,BluesTar burRito,20.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,kiDs maC & Cheese,12.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,kiDs cHeesebuRGer,12.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,ButTerMilk Pancakes,17.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,frieD CHiCken & panCakes,24.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,house cut fries,5.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,sTeel Cut oatmeal,16.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,truffle fries,7.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Caesar salad,8.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,green salad,8.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,BriocHe frencH toasT (3 sliCes),17.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,free range egg,2.25,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,1/2 avocado,4.25,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,toasted corn tortillas (3),2.25,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,hollandaise sauce,2.00,blue_star_diner.pdf,1,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Bsd BReakfasT Bowl — +,24.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,mac n CHeese gRatin,19.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,dl burgeR,21.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Journey Bowl,22.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,or jalapeño cheese sauce,2.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,The Bsd dirtY double,23.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Tuna Poke BoWl,25.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,YuCaTan Chicken BoWl,25.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Bsd vegGie burgeR,20.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,True,False,False,False,provisional
+node/5828001785,Blue Star Diner,Mexican cHilaquiles Bowl,24.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,The Bsd dirtY veGan,21.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,True,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,vegetaRian JaCkfRuiT Carnitas hasH BoWl,22.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,True,False,False,False,provisional
+node/5828001785,Blue Star Diner,frencH onion gRilled cheese — SOUPS & SALAD,21.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,soup of tHe MoMenT,8.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,albeRTa Bison CHili,12.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Caesar salaD,16.00,blue_star_diner.pdf,2,https://www.bluestardiner.ca/s/BSD-BL-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,CLASSY CHIX,16.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Bella Benny,19.50,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,"Cage-free basted eggs, crispy bacon, brown Kick Start Bowl",15.50,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,CHIX & WAFFLE,22.50,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,"Fried chicken strips, buttermilk waffle, Chorizo Scrambler Bowl",17.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Crazy about Avocado Toast,17.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Cheese LouIse,9.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,"cheese curds, dill ranch Falafel Scrambler Bowl",17.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Boss Burger,13.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,CHIX secret sauce FRIED CHIX,18.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,French Toast Pie,14.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Hot CHIX,15.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,dill ranch SUNNY DAY'S SUNDAE,9.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,California CHIX,15.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Falafel Burger,14.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,"Skillet fried falafel, hummus, sprouted Honey mustard",2.50,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,"prairie seeds, lemony labneh Hot sauce butter",2.50,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Strips & Fries,10.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Chocolate Waffle,10.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Melted cheese curds chocolate sauce,2.50,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Burger patty,4.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Fried chicken strips,7.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Grilled chicken breast,7.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,Fried potato wedges,6.95,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,French butter croissant,4.50,node_10049738704_4.pdf,1,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/10049738704,Chix Eggshop,"Vanilla, Chocolate, Strawberry or Mocha",10.95,node_10049738704_4.pdf,2,https://www.chixeggshop.com/s/CHIX_Table-Menu_Final_Web.pdf,2026-11-06,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,grilled chicken breast +,9.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Chorizo PoutiNe,18.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,house-Cut Fries,8.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,"DL mayo, parsley +",4.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,vegan jackfruit carNitas taCos (3),17.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,True,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Fish taCos (3),18.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,cheese sauce,2.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,hummus veG Bowl,16.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,ChiCken winGs,20.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Lemon Pepper + sub gluten-free bun Buffalo Hot,2.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,True,False,provisional
+node/5828001785,Blue Star Diner,tHe BsD DirtY VeGaN — Chipotle Honey Garlic,21.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,True,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,oNion rinGs,14.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,sauteeD BroCcolini,15.00,node_5828001785_3.pdf,1,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,soutHerN Buttermilk Fried ChiCken DiNner,28.00,node_5828001785_3.pdf,2,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,fish & cHips,25.00,node_5828001785_3.pdf,2,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,aPerol sPritz,9.00,node_5828001785_3.pdf,2,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,Premium house,8.00,node_5828001785_3.pdf,2,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,"jalapeño, pickled onion, sour cream, cilantro & chipotle crema",8.00,node_5828001785_3.pdf,2,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,kids grilled cheese,12.00,node_5828001785_3.pdf,2,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional
+node/5828001785,Blue Star Diner,kids chiCken finGers,12.00,node_5828001785_3.pdf,2,https://www.bluestardiner.ca/s/BSD-Dinner-temporary.pdf,2026-11-05,pdf,False,False,False,False,False,provisional

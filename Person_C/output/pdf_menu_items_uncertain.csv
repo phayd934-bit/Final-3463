@@ -1,0 +1,95 @@
+restaurant_name,item_name,price,filename,page_number,review_reason
+Blue Star Diner,gravy,2.00,blue_star_diner.pdf,1,
+Blue Star Diner,salad,3.00,blue_star_diner.pdf,2,
+Mogouyan Hand Pulled Noodle,Hand-Shredded,9.95,node_13343498577_12.pdf,4,
+Mogouyan Hand Pulled Noodle,Regular,16.95,node_13343498577_12.pdf,7,
+Mogouyan Hand Pulled Noodle,Regular 正常,17.95,node_13343498577_12.pdf,8,
+Mogouyan Hand Pulled Noodle,Large 大,20.95,node_13343498577_12.pdf,8,
+Mogouyan Hand Pulled Noodle,Regular 正常,15.95,node_13343498577_12.pdf,8,
+Mogouyan Hand Pulled Noodle,Large 大,18.95,node_13343498577_12.pdf,8,
+Mogouyan Hand Pulled Noodle,Regular 正常,18.95,node_13343498577_12.pdf,8,
+Mogouyan Hand Pulled Noodle,Large 大,21.95,node_13343498577_12.pdf,8,
+Mogouyan Hand Pulled Noodle,Regular 正常 Spice Level,18.95,node_13343498577_12.pdf,9,
+Mogouyan Hand Pulled Noodle,水果綠茶,7.95,node_13343498577_12.pdf,10,
+Mogouyan Hand Pulled Noodle,蜂蜜綠茶,7.95,node_13343498577_12.pdf,10,
+Mogouyan Hand Pulled Noodle,each 每個 Kelp Salad,2.95,node_13343498577_13.pdf,4,
+Mogouyan Hand Pulled Noodle,3 skewers 串 Lamb Skewers,9.95,node_13343498577_13.pdf,5,
+Mogouyan Hand Pulled Noodle,2 skewers 串 Squid Skewers,10.95,node_13343498577_13.pdf,5,
+Mogouyan Hand Pulled Noodle,Spice Level 正常 Regular,18.95,node_13343498577_13.pdf,8,
+Mogouyan Hand Pulled Noodle,Spice Level 正常 Regular,19.95,node_13343498577_13.pdf,9,
+Mogouyan Hand Pulled Noodle,ALLERGIES & DIETARY RESTRICTIONS 过敏与饮食限制 礦泉水,3.95,node_13343498577_13.pdf,10,
+Mogouyan Hand Pulled Noodle,170g,5.95,node_13343498577_10.pdf,5,
+Mogouyan Hand Pulled Noodle,170g,6.95,node_13343498577_10.pdf,5,
+Chix Eggshop,Coleslaw,5.95,node_10049738704_4.pdf,1,
+Chix Eggshop,Bacon,3.95,node_10049738704_4.pdf,1,
+The Alley,LA SÉLECTION D’ALLEY 濃醇奶香 / 拿鐵系列 (Soy Milk Option 豆奶 +,0.50,node_10266178244_18.pdf,1,
+Mogouyan Hand Pulled Noodle,脆炸豆腐,9.95,node_13343498577_7.pdf,3,
+Mogouyan Hand Pulled Noodle,3 skewers 串,9.95,node_13343498577_7.pdf,4,
+Mogouyan Hand Pulled Noodle,each 每個,2.95,node_13343498577_7.pdf,4,
+Mogouyan Hand Pulled Noodle,3 skewers 串 Beef Skewers,9.95,node_13343498577_7.pdf,5,
+Mogouyan Hand Pulled Noodle,3 skewers 串 Chicken Skewers,9.95,node_13343498577_7.pdf,5,
+Mogouyan Hand Pulled Noodle,Regular,17.95,node_13343498577_7.pdf,7,
+Mogouyan Hand Pulled Noodle,Large,20.95,node_13343498577_7.pdf,7,
+Mogouyan Hand Pulled Noodle,Regular,15.95,node_13343498577_7.pdf,7,
+Mogouyan Hand Pulled Noodle,Large,18.95,node_13343498577_7.pdf,7,
+Mogouyan Hand Pulled Noodle,Regular,18.95,node_13343498577_7.pdf,7,
+Mogouyan Hand Pulled Noodle,Large,21.95,node_13343498577_7.pdf,7,
+Mogouyan Hand Pulled Noodle,水果飲品,7.95,node_13343498577_7.pdf,9,
+Mogouyan Hand Pulled Noodle,軟飲,2.95,node_13343498577_7.pdf,9,
+Blue Star Diner,Nachos,21.00,node_5828001785_3.pdf,1,
+Blue Star Diner,GuaCamole,12.00,node_5828001785_3.pdf,1,
+Blue Star Diner,Caesar,8.00,node_5828001785_3.pdf,2,
+Blue Star Diner,marGarita,8.00,node_5828001785_3.pdf,2,
+Blue Star Diner,"When you order this menu item,",1.00,node_5828001785_3.pdf,2,
+Mogouyan Hand Pulled Noodle,2 skewers 串,10.95,node_13343498577_8.pdf,4,
+Mogouyan Hand Pulled Noodle,each 每個 Seasoned Egg,2.95,node_13343498577_8.pdf,4,
+Mogouyan Hand Pulled Noodle,Large Spice Level,18.95,node_13343498577_8.pdf,7,
+Mogouyan Hand Pulled Noodle,Spice Level Regular,18.95,node_13343498577_8.pdf,8,
+Mogouyan Hand Pulled Noodle,ALLERGIES & DIETARY RESTRICTIONS 过敏与饮食限制,3.95,node_13343498577_8.pdf,9,
+The Alley,(Soy Milk Option 豆奶 +,0.50,node_10266178244_16.pdf,1,
+The Alley,(Soy Milk Option +,0.50,node_10266178244_17.pdf,1,
+Blue Star Diner,"seeds, toasted flax seed & hemp hearts. yam fries S6 brioche french toast (1 slice)",5.00,blue_star_diner.pdf,1,Long item name; Possible description
+Blue Star Diner,"onions, parsley, cilantro, and avocado cream. Served with spiCy ButTerMilk fRied chicken sanDWiCh",24.00,blue_star_diner.pdf,2,Long item name; Possible description
+Blue Star Diner,"Romaine, gluten free croutons, grana padano cheese, bacon, When you order this menu item,",1.00,blue_star_diner.pdf,2,Long item name
+Mogouyan Hand Pulled Noodle,熱前菜 Fried Fififive 3 pcs 隻 Spice Wings,7.95,node_13343498577_12.pdf,3,Quantity included in name
+Mogouyan Hand Pulled Noodle,Veggie Spring Rolls 3 pcs 條,5.95,node_13343498577_12.pdf,3,Quantity included in name
+Mogouyan Hand Pulled Noodle,Fried Veggie 4pcs 隻 Dumplings,6.95,node_13343498577_12.pdf,3,Quantity included in name
+Mogouyan Hand Pulled Noodle,cilantro for a numbing mala flavour. Cucumber Wasabi Salad,7.95,node_13343498577_12.pdf,4,Possible description
+Mogouyan Hand Pulled Noodle,optional chili oil. Celery & Tofu Skin Salad,7.95,node_13343498577_12.pdf,4,Possible description
+Mogouyan Hand Pulled Noodle,Lamb Skewers 3 pcs 串,9.95,node_13343498577_12.pdf,5,Quantity included in name
+Mogouyan Hand Pulled Noodle,Beef Skewers 3 pcs 串,9.95,node_13343498577_12.pdf,5,Quantity included in name
+Mogouyan Hand Pulled Noodle,Enoki Mushroom 3 pcs 串,6.95,node_13343498577_12.pdf,6,Quantity included in name
+Mogouyan Hand Pulled Noodle,Please inform staff of any allergies or dietary restrictions before ordering.,3.95,node_13343498577_12.pdf,10,Long item name; Possible description
+Mogouyan Hand Pulled Noodle,Mochi Ice Cream 3 pcs 個,7.95,node_13343498577_12.pdf,11,Quantity included in name
+Mogouyan Hand Pulled Noodle,Bunny 3 pcs 個 Custard Buns,6.95,node_13343498577_12.pdf,11,Quantity included in name
+Mogouyan Hand Pulled Noodle,3 pcs 條 Veggie Spring Rolls,7.95,node_13343498577_13.pdf,2,Quantity included in name
+Mogouyan Hand Pulled Noodle,3 pcs 隻,6.95,node_13343498577_13.pdf,2,Quantity included in name
+Mogouyan Hand Pulled Noodle,4 pcs 隻,6.95,node_13343498577_13.pdf,3,Quantity included in name
+Mogouyan Hand Pulled Noodle,蒜香粉絲扇貝贝 2 pcs 只,9.95,node_13343498577_13.pdf,5,Quantity included in name
+Mogouyan Hand Pulled Noodle,a tomato and soy-based sauce. 水果飲品,7.95,node_13343498577_13.pdf,10,Possible description
+Mogouyan Hand Pulled Noodle,雪米糍 3 pcs 個 Mochi Ice Cream,7.95,node_13343498577_13.pdf,11,Quantity included in name
+Mogouyan Hand Pulled Noodle,红糖糍粑 3 pcs 個 Brown Sugar Sticky,6.95,node_13343498577_13.pdf,11,Quantity included in name
+Chix Eggshop,Ms. Piggy,14.95,node_10049738704_4.pdf,1,Possible description
+Chix Eggshop,"*Connie's Lager 473 ml, 5%,",12.95,node_10049738704_4.pdf,3,Possible drink; Quantity included in name
+Chix Eggshop,"*John's Pale Ale 473 ml, 0.3%, Village Brewery, Alberta",12.95,node_10049738704_4.pdf,3,Possible description; Quantity included in name
+Chix Eggshop,"Sweetwood Mac 473 ml, 5.9%,",13.95,node_10049738704_4.pdf,3,Possible description; Quantity included in name
+Chix Eggshop,"Serena Prosecco, Italy 200 ml,",12.95,node_10049738704_4.pdf,3,Possible drink; Quantity included in name
+Chix Eggshop,"Frico Lambrusco, ITALY 250 ml,",14.95,node_10049738704_4.pdf,3,Possible drink; Quantity included in name
+Chix Eggshop,"Tom Collins 5%, 355 ml,",11.95,node_10049738704_4.pdf,3,Quantity included in name
+Chix Eggshop,"Prickly Pear Lemonade 5%, 355 ml,",11.95,node_10049738704_4.pdf,3,Quantity included in name
+Chix Eggshop,"CHIX Caesar 1.5 oz,",12.95,node_10049738704_4.pdf,3,Possible description; Quantity included in name
+Mogouyan Hand Pulled Noodle,3 pcs 條 Veggie Spring Rolls,5.95,node_13343498577_7.pdf,2,Quantity included in name
+Mogouyan Hand Pulled Noodle,3 pcs 隻,7.95,node_13343498577_7.pdf,2,Quantity included in name
+Mogouyan Hand Pulled Noodle,4 pcs 隻 Fried Veggie Dumplings,6.95,node_13343498577_7.pdf,3,Quantity included in name
+Mogouyan Hand Pulled Noodle,蒜香粉絲扇貝 2 pcs 只 Garlic Seashell Scallop,9.95,node_13343498577_7.pdf,4,Quantity included in name
+Mogouyan Hand Pulled Noodle,玉兔奶黃包 3 pcs 個 Bunny Custard Buns,6.95,node_13343498577_7.pdf,10,Quantity included in name
+Blue Star Diner,"crema, diced tomato, bean / corn salsa, jalapeño, green onion, Caesar salad",17.00,node_5828001785_3.pdf,1,Long item name
+Blue Star Diner,"3 tacos w/vegan chipotle crema, radish, cilantro, parsley. Dl Burger",21.00,node_5828001785_3.pdf,1,Possible description
+Blue Star Diner,green onion and parsley garnish. cheese sauce,2.00,node_5828001785_3.pdf,1,Possible description
+Blue Star Diner,"Gluten free tempura battered and fried, served with chipotle crema. + sub gluten-free bun",2.00,node_5828001785_3.pdf,1,Long item name; Possible description
+Blue Star Diner,Served w/ toasted herb & garlic focaccia bread. FreNch onioN grilleD cHeese,21.00,node_5828001785_3.pdf,1,Long item name; Possible description
+Blue Star Diner,"Changes often, please ask your server. alBerta lamB NaanwiCH",24.00,node_5828001785_3.pdf,1,Possible description
+Blue Star Diner,house cut fries. Blue star BloNDe,6.00,node_5828001785_3.pdf,2,Possible description
+Blue Star Diner,fries. Sub gluten free bun +,2.00,node_5828001785_3.pdf,2,Possible description
+Mogouyan Hand Pulled Noodle,4 pcs 隻 House Special Sauce,6.95,node_13343498577_8.pdf,3,Quantity included in name
+Mogouyan Hand Pulled Noodle,蒜香粉絲扇貝贝 2 pcs 只 Garlic Seashell Scallop,9.95,node_13343498577_8.pdf,5,Quantity included in name
