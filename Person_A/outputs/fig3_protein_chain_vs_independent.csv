@@ -1,0 +1,3 @@
+group,restaurants_with_menu,n_high_protein,share_high_protein,ci95_low,ci95_high
+independent,137,3,0.022,0.007,0.062
+chain,65,0,0.0,0.0,0.056

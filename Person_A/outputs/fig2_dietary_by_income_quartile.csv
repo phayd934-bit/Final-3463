@@ -1,0 +1,5 @@
+nbhd_income_quartile,restaurants_with_menu,share_vegan,share_halal,share_gluten_free,share_high_protein,median_entree_price
+Q1 (lowest),77,0.195,0.052,0.208,0.013,14.5
+Q2,39,0.256,0.051,0.333,0.026,12.75
+Q3,38,0.184,0.026,0.316,0.0,15.95
+Q4 (highest),17,0.176,0.059,0.294,0.0,12.495

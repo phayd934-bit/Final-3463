@@ -38,7 +38,11 @@ def load():
     path = OUTPUTS / "neighborhood_summary.gpkg"
     if not path.exists():
         path = HANDOFF / "neighborhoods.gpkg"
-    return gpd.read_file(path)
+    return gpd.read_file(path), path
+
+
+# Date the OSM data was downloaded (from the log), not the date the map was drawn
+RETRIEVED = latest_log().get("a1_osm_api", {}).get("timestamp", TODAY)[:10]
 
 
 def classify(values, breaks):
@@ -95,7 +99,7 @@ def draw(gdf, value_col, excluded_mask, breaks, labels, title, subtitle, legend_
     fig.text(0.04, 0.94, subtitle, fontsize=8, color=TEXT_2, ha="left")
     fig.text(0.04, 0.025, "Sources: OpenStreetMap contributors (ODbL), Overpass API; City of Calgary "
              "Open Data (community boundaries, 2021 Federal Census by Community);\nStatistics Canada "
-             f"2021 Census. Restaurants = restaurant, cafe and fast-food places. Data retrieved {TODAY}.",
+             f"2021 Census. Restaurants = restaurant, cafe and fast-food places. Data retrieved {RETRIEVED}.",
              fontsize=6, color=TEXT_2, ha="left")
     fig.subplots_adjust(left=0.02, right=0.98, top=0.92, bottom=0.06)
     fig.savefig(outfile, facecolor=SURFACE)
@@ -104,7 +108,7 @@ def draw(gdf, value_col, excluded_mask, breaks, labels, title, subtitle, legend_
 
 
 def main():
-    gdf = load()
+    gdf, src = load()
     not_comparable = gdf["low_residential_flag"].astype(str).str.lower().isin(["true", "1"])
 
     # ---- Figure 1: restaurants per 1,000 residents ------------------------------
@@ -126,7 +130,7 @@ def main():
 
     log_step("a5_choropleth", figures=["fig1_restaurants_per_1000.png", "fig1b_cuisine_diversity.png"],
              comparable_neighbourhoods=int((~not_comparable).sum()),
-             source_layer=str(latest_log().get("a4_transform_base", {}).get("step", "")))
+             source_layer=f"{src.parent.name}/{src.name}", data_retrieved=RETRIEVED)
 
 
 if __name__ == "__main__":

@@ -163,6 +163,11 @@ def main(integrated: str | None):
     if "cuisine_primary" in d.columns:
         rest["cuisine_primary"] = rest["cuisine_primary"].fillna(
             rest["restaurant_id"].map(d.set_index("restaurant_id")["cuisine_primary"]))
+    # D extends source_flags with the menu modalities (html_scrape / pdf_extract / ocr);
+    # keep D's version so every row lists all the sources it came from.
+    if "source_flags" in d.columns:
+        rest["source_flags"] = rest["restaurant_id"].map(
+            d.set_index("restaurant_id")["source_flags"]).fillna(rest["source_flags"])
     unmatched = int((~d["restaurant_id"].isin(base["restaurant_id"])).sum())
     for c in ["menu_source", "n_menu_items", "median_entree_price"] + list(FLAGS):
         if c not in rest:

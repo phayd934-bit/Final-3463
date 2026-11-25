@@ -3,7 +3,7 @@ run_person_a.py - runs Person A's pipeline in order.
 
     python run_person_a.py                       # a1 -> a6 (acquire, join, handoff files, maps, licence check)
     python run_person_a.py --skip a6             # without the optional licence check
-    python run_person_a.py --integrated D.csv    # after Person D integrates: transform + maps only
+    python run_person_a.py --integrated D.csv    # after Person D integrates: transform, maps, Figure 2
 """
 
 import argparse
@@ -21,7 +21,8 @@ if __name__ == "__main__":
     a = ap.parse_args()
     here = Path(__file__).parent
     if a.integrated:
-        runs = [["a4_transform.py", "--integrated", str(Path(a.integrated).resolve())], ["a5_choropleth.py"]]
+        runs = [["a4_transform.py", "--integrated", str(Path(a.integrated).resolve())], ["a5_choropleth.py"],
+                ["a7_fig2_dietary.py"]]
     else:
         runs = [[s] for s in STEPS if s[:2] not in a.skip]
     for cmd in runs:
