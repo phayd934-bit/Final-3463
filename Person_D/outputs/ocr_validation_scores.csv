@@ -1,0 +1,9 @@
+metric,n,value
+median price within 10% of truth,3,0.0
+median price mean absolute error ($),3,5.82
+"dish recall (OCR dishes / true dishes, capped at 1)",3,0.272
+vegan flag accuracy,1,0.0
+halal flag accuracy,0,0.0
+gluten_free flag accuracy,1,0.0
+high_protein flag accuracy,0,0.0
+all dietary/protein flags accuracy,2,0.0

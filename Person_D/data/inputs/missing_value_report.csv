@@ -1,0 +1,20 @@
+,missing,pct_missing,handling
+restaurant_id,0,0.0,
+name,0,0.0,
+lat,323,100.0,Not in Person B's file; Person D fills from the master OSM table.
+lon,323,100.0,Not in Person B's file; Person D fills from the master OSM table.
+is_chain,0,0.0,
+brand,247,76.5,NaN = independent restaurant (no OSM brand tag).
+cuisine_primary,45,13.9,"OSM cuisine tag (first value); if missing, guessed from menu keywords (agrees with OSM 71% where both exist); NaN if neither."
+website,0,0.0,
+menu_source,0,0.0,Never missing: html / pdf / none.
+n_menu_items,207,64.1,"NaN = no priced menu obtained; 0 = menu read but no usable dishes after cleaning. Unique dish names, excluding add-ons."
+median_entree_price,213,65.9,"NaN = no prices (never 0). Median of each dish's lowest price; prices outside [1.0, 150.0] dropped, not imputed."
+vegan_option,121,37.5,"NaN = unknown: no menu text was obtained (site down, no menu online, or PDF only). Never False by default. An OSM diet:*=yes tag sets True even without a menu."
+halal_option,121,37.5,"NaN = unknown: no menu text was obtained (site down, no menu online, or PDF only). Never False by default. An OSM diet:*=yes tag sets True even without a menu."
+gluten_free_option,122,37.8,"NaN = unknown: no menu text was obtained (site down, no menu online, or PDF only). Never False by default. An OSM diet:*=yes tag sets True even without a menu."
+high_protein_flag,123,38.1,"NaN = unknown (no menu text). Menu claim or gram figure; marketing claim, not verified nutrition."
+neighborhood_id,0,0.0,
+nbhd_income_quartile,54,16.7,From Person A's neighbourhood join; NaN where the neighbourhood has no income data.
+date_acquired,0,0.0,Date the page was fetched; NaN never expected.
+source_flags,0,0.0,

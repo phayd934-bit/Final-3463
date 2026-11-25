@@ -1,0 +1,17 @@
+pandas
+numpy
+requests
+beautifulsoup4
+opencv-python-headless
+pytesseract
+pdf2image
+pdfplumber
+Pillow
+rapidfuzz
+matplotlib
+nbformat
+nbconvert
+ipykernel
+geopandas
+# System programs (not pip): Tesseract OCR (https://github.com/UB-Mannheim/tesseract/wiki on Windows)
+# and Poppler (for pdf2image). Add both to PATH.

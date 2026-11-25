@@ -1,0 +1,211 @@
+restaurant_id,name,website,is_chain,menu_source,tier,reason,has_pdf_link_from_C,neighborhood_id,nbhd_income_quartile
+node/1036720870,Tim Hortons,https://www.timhortons.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,MCK,Q4 (highest)
+node/10557465353,Carino,https://www.eatcarino.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,MIS,Q1 (lowest)
+node/10587815220,Oodle Noodle,https://www.oodlenoodle.ca/,False,none,1,"menu text read, no prices found (likely image menu)",False,BLN,Q1 (lowest)
+node/10684368792,Roy's Korean Kitchen,https://www.royskoreankitchen.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,MIS,Q1 (lowest)
+node/11049643557,Pegasus Greek Restaurant,https://www.pegasuscalgary.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,ALT,Q4 (highest)
+node/11184179537,Mille,https://milleyyc.ca/,False,none,1,"menu text read, no prices found (likely image menu)",False,DNW,Q1 (lowest)
+node/11287227588,Pink Door Pizza,https://www.pinkdoorpizza.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,MCT,Q3
+node/11467189132,The Rooftop YYC,https://therooftop.ca,False,html,1,"menu text read, no prices found (likely image menu)",False,DNC,Q1 (lowest)
+node/11541904830,Auttarote Thai Cuisine,https://www.auttarotethaicuisine.com/,False,html,1,"menu text read, no prices found (likely image menu)",False,DNC,Q1 (lowest)
+node/11586129908,Fatburger,https://www.fatburgercanada.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,COV,Q3
+node/12052335869,Mama Dessert,https://mamadessert.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,CHN,Q1 (lowest)
+node/12052360669,PurrTea,https://purrtea.ca/,False,none,1,"menu text read, no prices found (likely image menu)",False,SIG,Q3
+node/12113905339,Ramen Taka,https://ramentakayyc.wordpress.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,LMR,Q1 (lowest)
+node/12153130062,Saigon Chef,https://www.saigonchef.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,SOV,Q1 (lowest)
+node/12308844617,Lazy Loaf & Kettle,https://lazyloafandkettle.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,PKD,Q3
+node/12312721540,Chicken on the Way,http://www.chickenonthewaycalgary.ca/,True,none,1,"menu text read, no prices found (likely image menu)",False,HIL,Q3
+node/12547906420,Prairie Donair,https://prairiedonair.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,ARB,Q3
+node/12984549290,OPA! of Greece,https://opaofgreece.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,SOC,Q2
+node/12989374914,UNA Pizza + Wine,https://unapizzeria.com/,False,html,1,"menu text read, no prices found (likely image menu)",False,UND,
+node/13020044561,Actually Pretty Good,https://www.actuallyprettygood.ca/,False,none,1,"menu text read, no prices found (likely image menu)",False,BNK,Q1 (lowest)
+node/13065987083,Delish Pizza Box,https://delishpizzabox.ca,False,none,1,"menu text read, no prices found (likely image menu)",False,CAP,Q1 (lowest)
+node/13068155572,District 5,https://district5eats.ca/,False,none,1,"menu text read, no prices found (likely image menu)",False,BOW,Q1 (lowest)
+node/13087299223,CeCe's Coffee,https://cecescoffee.ca/,False,html,1,"menu text read, no prices found (likely image menu)",False,WHL,Q4 (highest)
+node/13115276753,Leopold's Tavern,https://leopoldstavern.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,BLN,Q1 (lowest)
+node/13175529920,Pizza 73,https://www.sait.ca/about-sait/campus/dining-on-campus,True,none,1,"menu text read, no prices found (likely image menu)",False,HIL,Q3
+node/13278171801,Holy Grill,https://holygrill.ca/,True,none,1,"menu text read, no prices found (likely image menu)",False,PCK,
+node/13294042549,Pita Pit,https://pitapit.ca/restaurants/macleod-trail/,True,none,1,"menu text read, no prices found (likely image menu)",False,KIN,Q1 (lowest)
+node/13317503233,Pizza Pizza,https://www.sait.ca/about-sait/campus/dining-on-campus,True,none,1,"menu text read, no prices found (likely image menu)",False,HIL,Q3
+node/13421885429,Barcelos Flame Grilled Chicken,https://barceloscanada.ca,True,none,1,"menu text read, no prices found (likely image menu)",False,CIA,
+node/13424495377,Modern Steak Southport,https://modernsteak.ca/,False,none,1,"menu text read, no prices found (likely image menu)",False,SOW,Q1 (lowest)
+node/13541653518,iyycburg,https://www.iyycburg.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,SOC,Q2
+node/13732800006,The Great Greek,https://thegreatgreek.ca/locations/calgary,False,none,1,"menu text read, no prices found (likely image menu)",False,PKH,Q3
+node/13751430219,Uncle Fatih's Pizza,https://unclefatih.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,BLN,Q1 (lowest)
+node/13897534491,CoCo Fresh Tea & Juice,https://www.cocofreshtea.ca/,True,none,1,"menu text read, no prices found (likely image menu)",False,RMT,Q2
+node/13899477713,Terre Café,https://www.germainhotels.com/en/alt-hotel/calgary-university-district/things-to-do/terre-cafe,False,none,1,"menu text read, no prices found (likely image menu)",False,UND,
+node/14015223266,iyycburg,https://iyycburg.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,WHL,Q4 (highest)
+node/14024746860,Baekban 1988,https://www.zomi.menu/shop/baekban,False,none,1,"menu text read, no prices found (likely image menu)",False,CHN,Q1 (lowest)
+node/14124085402,Shibuya Izakaya Sushi Restaurant,https://www.shibuyaizakaya.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,SKW,
+node/14138853314,August Moon,https://www.augustmoon.ca/,False,none,1,"menu text read, no prices found (likely image menu)",False,HAY,Q2
+node/1444036156,Golden Leaf Chinese Food,https://www.goldenleafchineserestaurant.ca/,False,none,1,"menu text read, no prices found (likely image menu)",False,GLA,Q1 (lowest)
+node/1444288009,Chez Nguyen,https://cheznguyenrestaurant.ca/,True,none,1,"menu text read, no prices found (likely image menu)",False,BLN,Q1 (lowest)
+node/1538895166,Second Cup,https://secondcup.com/en/location/braeside-shopping-centre/,True,none,1,"menu text read, no prices found (likely image menu)",False,BRA,Q2
+node/1587547407,A Taste of Saigon,https://www.atasteofsaigon.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,RYV,
+node/1630928650,Five Guys,https://www.fiveguys.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,EFV,
+node/1660078986,Great Canadian Pizza,https://greatcanadianpizza.net/,True,none,1,"menu text read, no prices found (likely image menu)",False,DNC,Q1 (lowest)
+node/1825042326,Tim Hortons,https://www.timhortons.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,CIT,Q3
+node/300621549,A&W,https://web.aw.ca/en/locations/1323/Calgary/422-mcknight-boulevard-northeast,True,none,1,"menu text read, no prices found (likely image menu)",False,GRV,Q1 (lowest)
+node/301299596,A&W,https://web.aw.ca/en/locations/1569/calgary/university-of-calgary,True,none,1,"menu text read, no prices found (likely image menu)",False,UOC,
+node/321910754,Starbucks,https://www.starbucks.ca/,True,none,1,"menu text read, no prices found (likely image menu)",False,COV,Q3
+node/3997766518,Famoso Neapolitan Pizzeria,https://famoso.ca/,True,none,1,"menu text read, no prices found (likely image menu)",False,CLI,Q1 (lowest)
+node/4558770822,Tom's House of Pizza,https://www.tomshouseofpizza.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,SOM,Q2
+node/4758986021,Native Tongues Taqueria,https://www.nativetongues.ca/,True,none,1,"menu text read, no prices found (likely image menu)",False,BLN,Q1 (lowest)
+node/4788835143,Ogam Chicken,https://ogamchicken.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,MNI,
+node/4792471885,Pies Plus,https://piespluscafe.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,LKB,Q4 (highest)
+node/4850235240,Mary Brown's,https://marybrowns.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,HIF,
+node/4951440781,Masala Bhavan,https://masalabhavan.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,RUT,Q1 (lowest)
+node/5134249726,Mestizo Taqueria,https://mestizoyyc.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,SSD,Q1 (lowest)
+node/5220597685,A&W,https://aw.ca,True,none,1,"menu text read, no prices found (likely image menu)",False,EVN,Q4 (highest)
+node/5227076723,iyycburg,https://www.iyycburg.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,HAY,Q2
+node/532125240,Starbucks,https://www.starbucks.ca/store-locator/store/1140,True,none,1,"menu text read, no prices found (likely image menu)",False,ARB,Q3
+node/5770748454,The Nash,https://www.thenashyyc.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,ING,Q2
+node/6333738838,Papa John's,https://www.papajohns.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,NOL,Q4 (highest)
+node/7192239894,Ibu,https://ibuyyc.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,SOC,Q2
+node/7981589472,Kingfisher,https://www.kingfisherseafood.net/,False,none,1,"menu text read, no prices found (likely image menu)",False,CHN,Q1 (lowest)
+node/9270916233,Regal Cat Café,https://www.regalcatcafe.com/,False,html,1,"menu text read, no prices found (likely image menu)",False,HIL,Q3
+node/928685791,Sky 360,https://www.sky360.ca/,False,none,1,"menu text read, no prices found (likely image menu)",False,DNC,Q1 (lowest)
+node/9692014031,Amato Gelato Cafe,https://www.amatogelatoalberta.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,BLN,Q1 (lowest)
+node/9697510217,Jerusalem Shawarma,https://jerusalemshawarma.ca/,True,none,1,"menu text read, no prices found (likely image menu)",False,LMR,Q1 (lowest)
+way/1340199802,Edelweiss Village,https://edelweissimports.com/,False,none,1,"menu text read, no prices found (likely image menu)",False,BNF,Q1 (lowest)
+way/1360288393,Tim Hortons,https://www.timhortons.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,WSP,Q4 (highest)
+way/210647765,Tim Hortons,https://www.timhortons.com/,True,none,1,"menu text read, no prices found (likely image menu)",False,SHI,
+way/218184116,The Living Room,https://livingroomrestaurant.ca/,False,none,1,"menu text read, no prices found (likely image menu)",False,BLN,Q1 (lowest)
+way/23395283,Burger King,https://www.burgerking.ca/,True,none,1,"menu text read, no prices found (likely image menu)",False,ARB,Q3
+way/276872497,Salt & Pepper,https://saltnpepper.ca/,False,html,1,"menu text read, no prices found (likely image menu)",False,BOW,Q1 (lowest)
+way/409066870,A&W,https://web.aw.ca/en/locations/1480/calgary/crowfoot-calgary,True,none,1,"menu text read, no prices found (likely image menu)",False,ARB,Q3
+way/45403256,Kinjo Westhills,https://kinjosushiandgrill.com,False,none,1,"menu text read, no prices found (likely image menu)",False,SIG,Q3
+way/567604256,Shiki Menya,https://shikimenya.ca/,False,none,1,"menu text read, no prices found (likely image menu)",False,BRD,Q1 (lowest)
+node/10235970577,Borough Bar & Grill,https://www.boroughbar.ca/,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,UND,
+node/10266178244,The Alley,https://www.the-alley.ca/,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,UND,
+node/12198114293,VBurger,https://www.heyvburger.com/,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,LMR,Q1 (lowest)
+node/12538517044,Quesada,https://quesada.ca/,True,pdf,2,"PDF-only menu, no extracted items from Person C",False,MNI,
+node/13114968892,South Street Burger,https://southstreetburger.com/locations/red-mile-calgary/,True,pdf,2,"PDF-only menu, no extracted items from Person C",False,LMR,Q1 (lowest)
+node/13189288218,Little Saigon Bistro,https://www.littlesaigonbistro.com/,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,SAW,
+node/13298179681,Namo Cafe & Bistro,https://namocafebistro.com/,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,BLN,Q1 (lowest)
+node/13298684355,Chicking.YYC Ramen & Onigiri,https://www.chickingyyc.ca/,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,TUX,Q2
+node/13343498577,Mogouyan Hand Pulled Noodle,https://www.mogouyannoodles.com/,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,FRA,
+node/13744351634,D Spot Dessert Cafe,https://dspotdessert.com/location/calgary-north-east,True,pdf,2,"PDF-only menu, no extracted items from Person C",False,MRL,Q1 (lowest)
+node/1700573377,The British Chippy,http://thebritishchippy.com/,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,BRI,Q3
+node/4777408268,Cornerstone Music Cafe,https://www.cornerstonemusic.ca,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,DRG,Q2
+node/4823764012,Fatburger,https://www.fatburgercanada.com/locations/fatburger-macleodtrail/,True,pdf,2,"PDF-only menu, no extracted items from Person C",False,FVI,
+node/5277969342,Bro'Kin Yolk,https://brokinyolk.ca,True,pdf,2,"PDF-only menu, no extracted items from Person C",False,EVN,Q4 (highest)
+node/7330229373,Booster Juice,https://boosterjuice.com/,True,pdf,2,"PDF-only menu, no extracted items from Person C",False,GAW,Q4 (highest)
+node/777346032,Silver Dragon Restaurant,https://www.silverdragoncalgary.com/,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,CHN,Q1 (lowest)
+node/9690103190,Edo Japan,https://www.edojapan.com/,True,pdf,2,"PDF-only menu, no extracted items from Person C",False,BLN,Q1 (lowest)
+node/9772379093,Paros Real Greek,https://parosrealgreek.com/,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,BLN,Q1 (lowest)
+node/9918296385,Freshii,https://www.freshii.com/,True,pdf,2,"PDF-only menu, no extracted items from Person C",False,BLN,Q1 (lowest)
+node/9920088976,The Attic Bar & Stage,https://www.theatticyyc.ca/,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,ING,Q2
+way/1422410872,Jugo Juice,https://jugojuice.com/locations/jugo-juice-north-hill-mall/,True,pdf,2,"PDF-only menu, no extracted items from Person C",False,HOU,Q4 (highest)
+way/1422410874,Thaï Express,https://thaiexpress.ca/location/north-hill-centre-ab/,True,pdf,2,"PDF-only menu, no extracted items from Person C",False,HOU,Q4 (highest)
+way/218547215,Grazers,https://www.calgaryzoo.com/plan-your-visit/eat-shop-play/grazers-restaurant/,False,pdf,2,"PDF-only menu, no extracted items from Person C",False,BRD,Q1 (lowest)
+node/10095970134,Subway,https://order.subway.com/en-CA,True,none,3,no menu text obtained,False,DNC,Q1 (lowest)
+node/10099915417,Ten Foot Henry,https://www.tenfoothenry.com/,False,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/1010584162,Sushi Ai,https://sushiaiyyc.ca/menu/,False,none,3,no menu text obtained,False,PAN,Q3
+node/10145430104,Savona Pizzeria,https://www.savonaspizza.ca/,False,none,3,no menu text obtained,False,CRE,Q1 (lowest)
+node/10288645756,Golden Dragon Hot Pot,https://goldendragonhotpot.com/,False,none,3,no menu text obtained,False,BRE,Q2
+node/10557465367,La Boulangerie,https://laboulangerie-bakery.business.site/,False,none,3,no menu text obtained,False,CLI,Q1 (lowest)
+node/10896891577,Ha Tien Vietnamese,https://hatienrestaurant.com/,False,none,3,no menu text obtained,False,CED,Q2
+node/1093140755,The Cheesecake Cafe,https://www.cheesecakecafe.ca/calgary-restaurant.html,False,none,3,no menu text obtained,False,FVI,
+node/1093140819,Bagolac Saigon Lemongrass Grill,http://bagolacsaigon.com/bagolacsaigon.com.html,False,none,3,no menu text obtained,False,MNI,
+node/11102818905,TG Juice,https://tg-juice-bar.com/,False,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/1116205523,Holy Grill,https://www.holygrill.ca/,True,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/11286478138,PB and J YYC,https://www.pbandjyyc.ca/,False,none,3,no menu text obtained,False,HIL,Q3
+node/11286478148,Maven,https://www.mavenyyc.ca/,False,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/11562455659,DISTRICT48 Kitchen + Bar,https://www.marriott.com/en-us/hotels/yycap-courtyard-calgary-airport/dining/district48/,False,none,3,no menu text obtained,False,HOR,
+node/11562455665,Velvet Cafe,https://velvetcafecalgary.ca/,False,none,3,no menu text obtained,False,MOP,Q3
+node/11563447523,Barrow Coffee Roasters,https://www.barrowespresso.com,True,none,3,no menu text obtained,False,LPK,Q1 (lowest)
+node/11563447525,Barrow Coffee Roasters,https://www.barrowespresso.com,True,none,3,no menu text obtained,False,DNC,Q1 (lowest)
+node/1158847518,Brewsters,https://brewsters.ca/locations/5519-53rd-street-s-e/,False,none,3,no menu text obtained,False,STD,
+node/12050498106,Pizza 73,https://www.pizza73.com/restaurant-locator/Alberta/CALGARY/3709-26-ave-ne/62,True,none,3,no menu text obtained,False,RUN,Q2
+node/12058986882,Pho Huong Viet Vietnamese Noodle House,https://phohuongviet17.com/,False,none,3,no menu text obtained,False,GDL,Q2
+node/12101824685,Noodlebox,https://www.noodlebox.ca/alberta,True,none,3,no menu text obtained,False,ARB,Q3
+node/12121266301,Pho VAN,https://phovancalgary.com/,False,none,3,no menu text obtained,False,RYV,
+node/12219630292,Umi Sushi Express,https://umisushiexpress.com/,False,none,3,no menu text obtained,False,UOC,
+node/12247198013,Frida's Coffee Home,https://fridascoffeehome.ca/,False,none,3,no menu text obtained,False,DNW,Q1 (lowest)
+node/12434673765,Souvlaki Fusion,https://souvlakifusion.com/,False,none,3,no menu text obtained,False,KIL,Q2
+node/12566194232,Crystie's Coffee House and Bistro Inc.,https://crystiesbistro.com/,False,none,3,no menu text obtained,False,WWO,
+node/12611270602,Savoy's South Indian Kitchen,https://savoys.ca/calgary/,False,none,3,no menu text obtained,False,WES,
+node/12801214955,Kim's Katsu,https://kimskatsu.ca/,False,none,3,no menu text obtained,False,SSD,Q1 (lowest)
+node/12837667116,Kukuruku Crispy Chicken,https://www.kukurukuchicken.com/,False,none,3,no menu text obtained,False,BRE,Q2
+node/12840971152,Pizza On Fire,https://www.pizzaonfire.net/,False,none,3,no menu text obtained,False,OGD,Q1 (lowest)
+node/12954704277,Big Wing's,https://bigwingscalgary.ca/,False,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/12981497106,Odd Sausage Plaza,https://oddsausage.ca/,False,none,3,no menu text obtained,False,HIL,Q3
+node/13000914858,Social Grounds,https://www.socialgroundsyyc.ca/,False,none,3,no menu text obtained,False,OAK,Q3
+node/13036915002,Tim Hortons,https://locations.timhortons.ca/en/ab/calgary/1301-16th-ave-nw/,True,none,3,no menu text obtained,False,HIL,Q3
+node/13046822086,I Love You Coffee Shop,https://iloveyoucoffeeshop.com/,False,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/13099836725,Purlieu Bistro,https://www.purlieubistro.com/,False,none,3,no menu text obtained,False,OAK,Q3
+node/13143811809,Earls,https://www.earls.ca/,True,none,3,no menu text obtained,False,WIL,Q3
+node/1325777416,Pizza Hut,https://www.pizzahut.ca/,True,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/1329355693,Saffron,http://www.saffrontakeout.ca/,False,none,3,no menu text obtained,False,BRE,Q2
+node/1365042891,The Big Cheese Poutinerie,https://mybigcheese.com/,False,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/1365077015,Hong Kong Garden Chinese Cuisine,http://www.hongkonggardenrestaurant.ca/,False,none,3,no menu text obtained,False,SHN,Q3
+node/13743543847,Memorial Drive Pizza & Donair,https://www.memorialdrivepizza.ca/,False,none,3,no menu text obtained,False,FHT,Q1 (lowest)
+node/1379580332,Subway,https://www.subway.com,True,none,3,no menu text obtained,False,MON,Q2
+node/13819599772,Marko's Kitchen,https://www.markoskitchen.ca/,False,none,3,no menu text obtained,False,MNI,
+node/14024746861,Shanghai Restaurant,https://www.shanghaicalgary.com/,False,none,3,no menu text obtained,False,CHN,Q1 (lowest)
+node/14042069201,Yellow Chilli Cuisine of India,https://yellowchillicalgary.com/,False,none,3,no menu text obtained,False,HIW,Q2
+node/14141057657,241 Pizza,https://locations.241pizza.com/ll/CA/Alberta/Calgary/2515-50th-Avenue-South-East,True,none,3,no menu text obtained,False,VAF,
+node/14246983159,Basil Express,https://basilexpress.ca/,False,none,3,no menu text obtained,False,SOC,Q2
+node/1444294915,Caesar's Steakhouse,http://www.caesarssteakhouse.com/home.htm,False,none,3,no menu text obtained,False,DNC,Q1 (lowest)
+node/1660083467,Redwater Rustic Grill,https://www.redwatergrille.com/bow-valley,False,none,3,no menu text obtained,False,DNC,Q1 (lowest)
+node/1668215140,Country Pizza,http://countrypizzacalgary.com/,False,none,3,no menu text obtained,False,COU,Q2
+node/1752190811,Mucho Burrito,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0083,True,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/1791074370,Babylon Restaurant and Lounge,http://www.babylonlounge.ca/,False,none,3,no menu text obtained,False,MAN,
+node/1925925858,Subway,https://world.subway.com/Countries/frmMenu.aspx?CC=CAN,True,none,3,no menu text obtained,False,SKR,Q2
+node/196715426,Juree's Thai Place,http://www.thaiplacegroups.com/Restaurant3.html,False,none,3,no menu text obtained,False,HOU,Q4 (highest)
+node/254088639,Tim Hortons,https://locations.timhortons.ca/en/ab/calgary/6460-centre-st-ne/,True,none,3,no menu text obtained,False,THO,Q1 (lowest)
+node/2879998774,Subway,https://restaurants.subway.com/canada/ab/calgary/141-crowfoot-way-nw-6,True,none,3,no menu text obtained,False,ARB,Q3
+node/291960926,Great Taste Chinese,http://greattastecalgary.com/,False,none,3,no menu text obtained,False,HUN,Q1 (lowest)
+node/3013206490,Mucho Burrito,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0022,True,none,3,no menu text obtained,False,DDG,Q4 (highest)
+node/4260473963,Mucho Burrito,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0042,True,none,3,no menu text obtained,False,ARB,Q3
+node/4275400144,Centre Street Pita,https://Centrestreetpita.com,False,none,3,no menu text obtained,False,CRE,Q1 (lowest)
+node/4772212764,Subway,https://restaurants.subway.com/canada/ab/calgary/9737-macleod-trail-s,True,none,3,no menu text obtained,False,HAY,Q2
+node/4783689233,Red Rock Pizza Express,https://www.redrockpizzaexpress.com/,False,none,3,no menu text obtained,False,SHN,Q3
+node/4812776680,Pfanntastic Pannenkoek Haus,https://www.dutchpancakes.ca/,False,none,3,no menu text obtained,False,NGM,Q3
+node/4853683823,Philosafy Coffee,https://www.philosafy.com/,False,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/4884484202,Mercato,https://www.mercatogourmet.com/restaurant.html,False,none,3,no menu text obtained,False,MIS,Q1 (lowest)
+node/4946539837,Analog Coffee,https://www.analogcoffee.ca/,True,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/4946539838,BeaverTails,https://beavertails.com/,False,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/4995514812,Fast-Lane Pizza,https://www.fastlanepizza.com/,False,none,3,no menu text obtained,False,WIL,Q3
+node/5148024999,Pizza 73,https://www.pizza73.com/restaurant-locator/Alberta/CALGARY/250-crowfoot-cr-nw/30,True,none,3,no menu text obtained,False,ARB,Q3
+node/5240223236,Subway,http://subway.ca,True,none,3,no menu text obtained,False,KIL,Q2
+node/5514644227,Panda Express,https://www.pandaexpress.ca/locations/calgary/409-east-hills-blvd-se,True,none,3,no menu text obtained,False,BVD,
+node/6270760315,Mojo's Pizzeria & Donair,http://mojospizzaanddonair.com/,False,none,3,no menu text obtained,False,KIL,Q2
+node/6311428939,Fusion Sushi,https://www.fusionsushicalgary.com/,False,none,3,no menu text obtained,False,DNC,Q1 (lowest)
+node/6328373188,KFC,https://www.kfc.ca/restaurants/kfc-32nd-street/T1Y%206B9,True,none,3,no menu text obtained,False,HOR,
+node/6333754624,Mucho Burrito,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0075,True,none,3,no menu text obtained,False,DBC,
+node/6417180085,Patisserie du Soleil,https://www.patisseriedusoleil.com,False,none,3,no menu text obtained,False,WBN,Q3
+node/679513132,Waves Coffee House,https://wavescoffee.com,True,none,3,no menu text obtained,False,SPH,Q4 (highest)
+node/6983281094,Zaika Restaurant,https://www.zaikatheindiandelicacy.ca,False,none,3,no menu text obtained,False,ROY,Q4 (highest)
+node/7015087637,Mucho Burrito,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0077,True,none,3,no menu text obtained,False,MRL,Q1 (lowest)
+node/7836114830,Pelican Pier,https://www.pelicanpier.ca/kitchen,False,none,3,no menu text obtained,False,NHV,Q2
+node/7850439255,Deagla,https://www.deaglarestaurant.com/,False,none,3,no menu text obtained,False,FLI,
+node/821559919,Prime Time,https://primetimerestaurant.ca/,False,none,3,no menu text obtained,False,RAM,Q2
+node/8495295748,Hankki Korean Street Food,https://hankkica.com/,False,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/8554964223,Dragon Pearl,https://dragonpearl.ca/,False,none,3,no menu text obtained,False,ING,Q2
+node/8793422205,Saigon Red Sky,https://www.saigon-red-sky.com/,False,none,3,no menu text obtained,False,BED,Q2
+node/8795934729,Tokyo Street Market,https://tokyostreetmarket.com/,False,none,3,no menu text obtained,False,CRE,Q1 (lowest)
+node/9545829052,Luxor Emporium Cafe,http://www.luxorcafe.ca/,False,none,3,no menu text obtained,False,DNC,Q1 (lowest)
+node/9552319460,Mucho Burrito,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0136,True,none,3,no menu text obtained,False,SGL,
+node/9581502464,Mucho Burrito,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0063,True,none,3,no menu text obtained,False,ASP,Q4 (highest)
+node/963801850,Milestones,https://www.milestonesrestaurants.com/location_map.php?id=35,True,none,3,no menu text obtained,False,VAR,Q2
+node/963833165,Aji Ichiban Sushi,http://www.aji-ichiban.com,False,none,3,no menu text obtained,False,SUN,
+node/9643953982,Deagla,https://deagla.ca/legacy/,False,none,3,no menu text obtained,False,LEG,Q3
+node/9697404614,Fork and Salad,https://forkandsalad.com/,False,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/9721663212,Taste of India,https://tasteofindia.ca/,False,none,3,no menu text obtained,False,SNA,Q1 (lowest)
+node/9748007726,Café du Centre,https://www.cafeducentre.ca/,True,none,3,no menu text obtained,False,CLI,Q1 (lowest)
+node/9794117293,Asadal,http://www.asadal.ca/,False,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+node/989006960,Ricky's,http://www.rickys-restaurants.com,True,none,3,no menu text obtained,False,SUN,
+relation/19965221,Higher Ground Cafe,https://highergroundcafe.ca/,False,none,3,no menu text obtained,False,BNF,Q1 (lowest)
+way/107499159,lulu,https://www.lulubar.ca/,False,none,3,no menu text obtained,False,BLN,Q1 (lowest)
+way/1327771511,Angel's Drive In,https://www.angelsdrivein.com/,False,none,3,no menu text obtained,False,BOW,Q1 (lowest)
+way/1338787104,Mazaj Lounge & Restaurant,https://www.mazajloungecalgary.com/,False,none,3,no menu text obtained,False,TUX,Q2
+way/1415151871,Wendy's,https://locations.wendys.com/canada/ab/calgary/121-150-crowfoot-crescent-nw,True,none,3,no menu text obtained,False,ARB,Q3
+way/1436968490,Strip Joint,https://stripjointchicken.com/,False,none,3,no menu text obtained,False,DNE,Q1 (lowest)
+way/147576628,Bow Valley Ranche Restaurant,https://www.bvrrestaurant.com/,False,none,3,no menu text obtained,False,FPK,
+way/26819124,National,https://www.ntnl.ca/national-westhills/home-ntnlwest,False,none,3,no menu text obtained,False,SIG,Q3
+way/27203891,Tim Hortons,https://locations.timhortons.ca/en/ab/calgary/8338-18th-st-se/,True,none,3,no menu text obtained,False,RIV,Q3
+way/273198390,Chili's,https://www.chilis.com/EN/locations/Pages/LocationLanding.aspx?RestaurantId=701.060.0004&Tab=0&OnlineEnabled=False,True,none,3,no menu text obtained,False,NAW,
+way/541188847,Subway,https://www.subway.com/,True,none,3,no menu text obtained,False,CRA,Q4 (highest)
+way/547491469,Local 522,https://www.local522.ca/,False,none,3,no menu text obtained,False,DNC,Q1 (lowest)
