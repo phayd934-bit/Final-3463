@@ -1,0 +1,21 @@
+field,type,modality / source,meaning,missing means
+restaurant_id,string,API (OSM),"OSM element id, shared key (e.g. node/123)",never missing
+"name, lat, lon, amenity_type, is_chain, brand, cuisine_raw, website, opening_hours",mixed,API (OSM),As delivered by Person A (see SCHEMA.md),see Person A's notes
+cuisine_primary,category,API (OSM) + html scrape,A's 22 cuisine groups; blanks filled from B's menu-keyword guess (cuisine_source says which),blank = no OSM tag and no confident guess
+osm_diet_vegan / _vegetarian / _halal / _gluten_free,string,API (OSM),OSM diet tags; yes/only counted as True in the flags below,"blank = untagged (unknown, never 'no')"
+"neighborhood_id, neighborhood_name, sector",string,Geospatial,City of Calgary community (point-in-polygon),never missing
+"dist_nearest_transit_m, stops_within_400m",float/int,Geospatial (GTFS),Metres to nearest Calgary Transit stop; stops within 400 m,never missing
+"nbhd_median_income, nbhd_pop_density",float,API (Census) + geospatial,Neighbourhood median household income 2020; residents per km2,blank = no census income (industrial/park/new suburb/suppressed)
+date_acquired,date,Provenance,When Person A downloaded the OSM record,never missing
+source_flags,string,Provenance,Modalities that touched the row: osm_api;geospatial;census_api + html_scrape / pdf_extract / ocr,never missing
+scraped_in_B_sample,bool,Provenance,True if Person B tried this restaurant's website,never missing
+menu_source,category,Provenance,Where the menu text came from: html / pdf / ocr / none. html with no price = a menu page was read but had no prices,none = nothing readable or not scraped
+menu_status,category,Provenance,priced / text_only / pdf_not_yet_extracted / no_menu_found / not_scraped,never missing
+menu_sources_all,string,Provenance,"All sources that produced priced dishes, e.g. html;ocr",blank = no priced dishes
+n_menu_items,int,Scraping / PDF / OCR,Unique priced dishes after cleaning (add-ons excluded),"blank = no priced menu; 0 = menu read, no usable dishes"
+median_entree_price,"float, CAD",Scraping / PDF / OCR,"Median of each dish's lowest price (B's rule, $1-$150). It includes sides, so it is a typical DISH price, not strictly entrees","blank = unknown, never 0"
+price_available,bool,Derived,True when median_entree_price is present,never missing
+"vegan_option, halal_option, gluten_free_option",bool,Scraping / PDF / OCR + OSM tags,True if any source or OSM tag says so; False only if a menu was read and none says so,blank = no menu text read (unknown)
+high_protein_flag,bool,Scraping / PDF / OCR,"Menu claim ('high protein', 'protein bowl') or 'NN g protein'. A marketing claim, not verified nutrition",blank = no menu text read
+menu_date_acquired,date,Provenance,Date the menu page / PDF / image was fetched,blank where menu_source = none
+cuisine_source,category,Provenance,osm or menu_keywords,blank where cuisine unknown

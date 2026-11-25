@@ -1,0 +1,22 @@
+metric,count,denominator,pct,note
+restaurants in dataset (OSM),2639,2639,100.0,
+with a website,1166,2639,44.2,OSM website tag
+in Person B's scrape sample,323,1166,27.7,of restaurants with a website
+menu text read (any source),202,323,62.5,of the scraped sample
+priced menu (n_menu_items > 0),123,323,38.1,of the scraped sample
+  ... from html,110,323,34.1,
+  ... from pdf (Person C),2,323,0.6,
+  ... from ocr (Person D),11,323,3.4,
+matched to an OCR record (any),44,323,13.6,rows in D_ocr_menus.csv
+vegan_option known,204,323,63.2,of the scraped sample (includes OSM diet tags set to True)
+vegan_option = True (share of known),44,204,21.6,
+halal_option known,204,323,63.2,of the scraped sample (includes OSM diet tags set to True)
+halal_option = True (share of known),13,204,6.4,
+gluten_free_option known,203,323,62.8,of the scraped sample (includes OSM diet tags set to True)
+gluten_free_option = True (share of known),56,203,27.6,
+high_protein_flag known,202,323,62.5,of the scraped sample (includes OSM diet tags set to True)
+high_protein_flag = True (share of known),3,202,1.5,
+outside sample: flag True only from an OSM diet tag,56,2639,2.1,not comparable to scraped rows (never False) - excluded from Figure 2
+cuisine known (A's OSM group),2111,2639,80.0,
+cuisine known after menu-keyword fill,2132,2639,80.8,
+PDF-only menus still not extracted,11,323,3.4,needs Person C

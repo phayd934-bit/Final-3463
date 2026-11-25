@@ -1,0 +1,324 @@
+restaurant_id,name,lat,lon,is_chain,brand,cuisine_primary,website,menu_source,n_menu_items,median_entree_price,vegan_option,halal_option,gluten_free_option,high_protein_flag,neighborhood_id,nbhd_income_quartile,date_acquired,source_flags
+node/1157138027,Pulcinella,,,False,,italian,https://pulcinella.ca/,html,2.0,5.5,False,False,True,False,HIL,Q3,2026-11-05,osm|scrape
+node/11184179537,Mille,,,False,,italian,https://milleyyc.ca/,none,,,False,False,False,False,DNW,Q1 (lowest),2026-11-06,osm|scrape
+node/5240223236,Subway,,,True,Subway,sandwich,http://subway.ca,none,,,,,,,KIL,Q2,2026-11-06,osm
+node/12993289276,BarBurrito,,,True,BarBurrito,mexican,https://www.barburrito.ca/location/crowfoot/,html,2.0,4.5,False,False,False,False,ARB,Q3,2026-11-06,osm|scrape
+node/8795934725,Po-ke,,,False,,asian,https://po-ke.ca/,html,22.0,10.95,True,False,False,False,CRE,Q1 (lowest),2026-11-06,osm|scrape
+node/12264842661,Italiano Please!,,,False,,pizza,https://www.italianoplease.com/,html,71.0,7.0,True,False,True,False,DNC,Q1 (lowest),2026-11-06,osm|scrape
+node/4951440781,Masala Bhavan,,,False,,indian,https://masalabhavan.com/,none,,,False,False,True,False,RUT,Q1 (lowest),2026-11-06,osm|scrape
+node/13128364611,Chef's N Farmers,,,False,,burger,https://chefsfarmers.ca/,html,38.0,15.5,False,False,False,False,GPK,,2026-11-06,osm|scrape
+node/13819599772,Marko's Kitchen,,,False,,balkan,https://www.markoskitchen.ca/,none,,,True,,True,,MNI,,2026-11-05,osm|scrape
+node/6417180085,Patisserie du Soleil,,,False,,french,https://www.patisseriedusoleil.com,none,,,,,,,WBN,Q3,2026-11-06,osm|scrape
+node/12434673765,Souvlaki Fusion,,,False,,greek,https://souvlakifusion.com/,none,,,,,,,KIL,Q2,2026-11-06,osm
+node/296984912,Boston Pizza,,,True,Boston Pizza,pizza,http://www.bostonpizza.com,html,1.0,15.0,False,False,False,False,CHV,Q1 (lowest),2026-11-06,osm|scrape
+node/7243675558,Tres Marias Mexican Food Market,,,False,,mexican,https://www.tresmarias.ca/,html,226.0,10.69,True,False,True,False,SOC,Q2,2026-11-05,osm|scrape
+node/14024746861,Shanghai Restaurant,,,False,,chinese,https://www.shanghaicalgary.com/,none,,,,,,,CHN,Q1 (lowest),2026-11-06,osm|scrape
+way/1422410872,Jugo Juice,,,True,Jugo Juice,juice,https://jugojuice.com/locations/jugo-juice-north-hill-mall/,pdf,,,True,False,True,False,HOU,Q4 (highest),2026-11-06,osm|scrape
+way/45403256,Kinjo Westhills,,,False,,japanese,https://kinjosushiandgrill.com,none,,,False,False,True,False,SIG,Q3,2026-11-06,osm|scrape
+node/6311428939,Fusion Sushi,,,False,,sushi,https://www.fusionsushicalgary.com/,none,,,,,,,DNC,Q1 (lowest),2026-11-05,osm|scrape
+node/13946114395,Vietnamese Pho Togo,,,False,,vietnamese,https://vietnamesephotogo.com/?,html,54.0,16.25,False,False,False,False,CAM,Q3,2026-11-06,osm|scrape
+node/13046822086,I Love You Coffee Shop,,,False,,coffee_shop,https://iloveyoucoffeeshop.com/,none,,,,,,,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/4260473963,Mucho Burrito,,,True,Mucho Burrito,mexican,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0042,none,,,,,,,ARB,Q3,2026-11-06,osm|scrape
+node/9697510217,Jerusalem Shawarma,,,True,,mediterranean,https://jerusalemshawarma.ca/,none,,,False,False,False,False,LMR,Q1 (lowest),2026-11-05,osm|scrape
+node/10099915417,Ten Foot Henry,,,False,,,https://www.tenfoothenry.com/,none,,,,,,,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/11102818905,TG Juice,,,False,,juice,https://tg-juice-bar.com/,none,,,,,,,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/10235970577,Borough Bar & Grill,,,False,,,https://www.boroughbar.ca/,pdf,,,False,False,False,False,UND,,2026-11-06,osm|scrape
+node/254088639,Tim Hortons,,,True,Tim Hortons,coffee_shop,https://locations.timhortons.ca/en/ab/calgary/6460-centre-st-ne/,none,,,,,,,THO,Q1 (lowest),2026-11-05,osm|scrape
+node/10095970134,Subway,,,True,Subway,sandwich,https://order.subway.com/en-CA,none,,,,,,,DNC,Q1 (lowest),2026-11-06,osm
+relation/19965221,Higher Ground Cafe,,,False,,coffee_shop,https://highergroundcafe.ca/,none,,,,,,,BNF,Q1 (lowest),2026-11-06,osm|scrape
+node/5514644227,Panda Express,,,True,Panda Express,chinese,https://www.pandaexpress.ca/locations/calgary/409-east-hills-blvd-se,none,,,,,,,BVD,,2026-11-06,osm|scrape
+node/6270760315,Mojo's Pizzeria & Donair,,,False,,pizza,http://mojospizzaanddonair.com/,none,,,,,,,KIL,Q2,2026-11-06,osm
+node/12050498106,Pizza 73,,,True,Pizza 73,pizza,https://www.pizza73.com/restaurant-locator/Alberta/CALGARY/3709-26-ave-ne/62,none,,,,,,,RUN,Q2,2026-11-06,osm
+node/196695456,Boston Pizza,,,True,Boston Pizza,pizza,https://bostonpizza.com/en/locations/dalhousie.html,html,1.0,15.0,True,False,True,False,DAL,Q2,2026-11-06,osm|scrape
+node/11563447523,Barrow Coffee Roasters,,,True,,coffee_shop,https://www.barrowespresso.com,none,,,,,,,LPK,Q1 (lowest),2026-11-06,osm|scrape
+way/1327771511,Angel's Drive In,,,False,,burger,https://www.angelsdrivein.com/,none,,,,,,,BOW,Q1 (lowest),2026-11-06,osm
+node/13202912702,Great Canadian Pizza,,,True,,pizza,https://mahogany.greatcanadianpizza.net,html,48.0,13.99,False,False,True,False,MAH,Q4 (highest),2026-11-06,osm|scrape
+node/13515979525,SS106 Aperitivo Bar,,,False,,italian,https://www.ss106yyc.com/,html,18.0,16.0,False,False,False,False,REN,Q2,2026-11-06,osm|scrape
+node/834921331,Higher Ground,,,False,,mexican,https://www.highergroundcafe.ca/,html,1.0,2.25,True,False,True,False,HIL,Q3,2026-11-06,osm|scrape
+node/5134249726,Mestizo Taqueria,,,False,,mexican,https://mestizoyyc.com/,none,,,False,False,False,False,SSD,Q1 (lowest),2026-11-05,osm|scrape
+node/13639567468,Nikos Pizza,,,False,,pizza,https://nikospizza.ca/,html,13.0,18.0,False,False,False,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/12051454270,Beirut Street Food,,,False,,lebanese,https://www.beirutstreetfood.ca/,html,23.0,5.5,False,False,False,False,FAI,Q2,2026-11-06,osm|scrape
+node/4780128982,Little Spice,,,False,,indian,http://littlespice.ca/,html,85.0,14.99,False,False,False,False,HAY,Q2,2026-11-06,osm|scrape
+node/13899477713,Terre Café,,,False,,coffee_shop,https://www.germainhotels.com/en/alt-hotel/calgary-university-district/things-to-do/terre-cafe,none,,,False,False,False,False,UND,,2026-11-05,osm|scrape
+node/8495295748,Hankki Korean Street Food,,,False,,korean,https://hankkica.com/,none,,,,,,,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/12219630292,Umi Sushi Express,,,False,,sushi,https://umisushiexpress.com/,none,,,,,,,UOC,,2026-11-06,osm|scrape
+node/13143811809,Earls,,,True,Earls,american,https://www.earls.ca/,none,,,,,,,WIL,Q3,2026-11-06,osm
+node/13021840678,A-BoonSik,,,False,,korean,https://www.amartyyc.com/aboonsik,html,19.0,9.5,False,False,False,False,BLN,Q1 (lowest),2026-11-05,osm|scrape
+node/10204829880,The Banquet,,,False,,italian,https://thebanquetbar.com/,html,12.0,3.99,False,False,True,False,UND,,2026-11-06,osm|scrape
+node/10896891577,Ha Tien Vietnamese,,,False,,vietnamese,https://hatienrestaurant.com/,none,,,,,,,CED,Q2,2026-11-06,osm|scrape
+node/10557465367,La Boulangerie,,,False,,,https://laboulangerie-bakery.business.site/,none,,,,,,,CLI,Q1 (lowest),2026-11-06,osm
+node/12101824683,Meltwich Food Co,,,False,,burger,https://meltwich.com/location/crowfoot/,html,7.0,8.0,True,False,False,False,ARB,Q3,2026-11-05,osm|scrape
+node/1700573377,The British Chippy,,,False,,fish_and_chips,http://thebritishchippy.com/,pdf,,,,,,,BRI,Q3,2026-11-06,osm|scrape
+node/1825042326,Tim Hortons,,,True,Tim Hortons,coffee_shop,https://www.timhortons.com/,none,,,False,False,False,False,CIT,Q3,2026-11-06,osm|scrape
+node/5148024999,Pizza 73,,,True,Pizza 73,pizza,https://www.pizza73.com/restaurant-locator/Alberta/CALGARY/250-crowfoot-cr-nw/30,none,,,,,,,ARB,Q3,2026-11-06,osm
+node/12249409808,Blanco Cantina,,,False,,mexican,https://www.blancocantina.ca/en/locations/ab/calgary/1140-kensington-rd-nw,html,47.0,19.0,True,False,True,False,HIL,Q3,2026-11-05,osm|scrape
+node/11562459083,Monogram Coffee,,,True,,coffee_shop,https://monogramcoffee.com,html,16.0,38.23,False,False,False,False,BRT,,2026-11-06,osm|scrape
+node/13424495377,Modern Steak Southport,,,False,,steak_house,https://modernsteak.ca/,none,,,False,False,False,False,SOW,Q1 (lowest),2026-11-06,osm|scrape
+node/13541653518,iyycburg,,,True,,burger,https://www.iyycburg.com/,none,,,True,True,True,False,SOC,Q2,2026-11-06,osm|scrape
+node/14015223266,iyycburg,,,True,,burger,https://iyycburg.com/,none,,,True,True,True,False,WHL,Q4 (highest),2026-11-05,osm|scrape
+node/11049643557,Pegasus Greek Restaurant,,,False,,greek,https://www.pegasuscalgary.com/,none,,,False,False,False,False,ALT,Q4 (highest),2026-11-06,osm|scrape
+node/4788835143,Ogam Chicken,,,False,,korean,https://ogamchicken.com/,none,,,False,False,False,False,MNI,,2026-11-06,osm|scrape
+way/547491469,Local 522,,,False,,,https://www.local522.ca/,none,,,,,,,DNC,Q1 (lowest),2026-11-06,osm|scrape
+node/11562455665,Velvet Cafe,,,False,,,https://velvetcafecalgary.ca/,none,,,,,,,MOP,Q3,2026-11-06,osm
+node/13020044561,Actually Pretty Good,,,False,,pizza,https://www.actuallyprettygood.ca/,none,,,False,False,False,False,BNK,Q1 (lowest),2026-11-06,osm|scrape
+node/13732800006,The Great Greek,,,False,,greek,https://thegreatgreek.ca/locations/calgary,none,,,False,False,False,False,PKH,Q3,2026-11-06,osm|scrape
+way/157656054,The Cattle Baron,,,False,,steak_house,https://www.cattlebaroncalgary.com/,html,71.0,23.0,False,False,True,False,SDC,Q4 (highest),2026-11-06,osm|scrape
+node/1735731183,Saltlik,,,False,,steak_house,https://saltlik.com/calgary/,html,46.0,21.75,False,False,False,False,DNC,Q1 (lowest),2026-11-05,osm|scrape
+node/13175529920,Pizza 73,,,True,Pizza 73,pizza,https://www.sait.ca/about-sait/campus/dining-on-campus,none,,,False,True,False,False,HIL,Q3,2026-11-06,osm|scrape
+node/532125240,Starbucks,,,True,Starbucks,coffee_shop,https://www.starbucks.ca/store-locator/store/1140,none,,,False,False,False,False,ARB,Q3,2026-11-06,osm|scrape
+node/9697404614,Fork and Salad,,,False,,salad,https://forkandsalad.com/,none,,,,,,,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/11286478138,PB and J YYC,,,False,,sandwich,https://www.pbandjyyc.ca/,none,,,,,,,HIL,Q3,2026-11-05,osm|scrape
+node/3013206490,Mucho Burrito,,,True,Mucho Burrito,mexican,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0022,none,,,,,,,DDG,Q4 (highest),2026-11-06,osm|scrape
+node/1329355693,Saffron,,,False,,indian,http://www.saffrontakeout.ca/,none,,,,,,,BRE,Q2,2026-11-06,osm|scrape
+node/321910754,Starbucks,,,True,Starbucks,coffee_shop,https://www.starbucks.ca/,none,,,False,False,False,False,COV,Q3,2026-11-06,osm|scrape
+node/623427724,Friends Cafe,,,False,,,https://friendscafeyyc.ca/,html,65.0,5.95,False,False,False,False,EDG,Q4 (highest),2026-11-05,osm|scrape
+node/13897534491,CoCo Fresh Tea & Juice,,,True,CoCo,bubble_tea,https://www.cocofreshtea.ca/,none,,,False,False,False,False,RMT,Q2,2026-11-06,osm|scrape
+node/12052360669,PurrTea,,,False,,burger,https://purrtea.ca/,none,,,False,False,False,False,SIG,Q3,2026-11-06,osm|scrape
+node/1311368322,The Imperial Tap,,,False,,burger,https://imperialtap.ca/,html,117.0,10.0,False,False,True,False,DNC,Q1 (lowest),2026-11-06,osm|scrape
+node/10684368792,Roy's Korean Kitchen,,,False,,korean,https://www.royskoreankitchen.com/,none,,,False,False,False,False,MIS,Q1 (lowest),2026-11-05,osm|scrape
+node/4818671207,O'Sullivan's,,,False,,grill,https://osullivans.ca/,html,40.0,11.0,False,False,False,False,WND,Q2,2026-11-06,osm|scrape
+node/4751816443,Royal Pizza Parkhill,,,False,,pizza,https://royalpizza.ca/,html,93.0,15.95,False,False,True,False,PKH,Q3,2026-11-06,osm|scrape
+node/9692014049,5 Senses Ramen & Sushi Bar,,,False,,japanese,https://5sensesyyc.com/,html,43.0,13.0,True,False,True,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+way/1257279283,Stacked,,,False,,pancake,https://www.stackedpancakehouse.ca/restaurant/calgary-sarcee-trail-nw/,html,141.0,13.99,False,False,True,False,SHW,Q3,2026-11-05,osm|scrape
+node/13036915002,Tim Hortons,,,True,Tim Hortons,coffee_shop,https://locations.timhortons.ca/en/ab/calgary/1301-16th-ave-nw/,none,,,,,,,HIL,Q3,2026-11-06,osm|scrape
+way/147576628,Bow Valley Ranche Restaurant,,,False,,,https://www.bvrrestaurant.com/,none,,,,,,,FPK,,2026-11-06,osm|scrape
+node/13751430222,Kinton Ramen,,,False,,ramen,https://kintonramen.com/location/mission-calgary/,html,10.0,7.99,False,False,False,False,MIS,Q1 (lowest),2026-11-06,osm|scrape
+node/12538517044,Quesada,,,True,Quesada,mexican,https://quesada.ca/,pdf,,,False,False,False,False,MNI,,2026-11-05,osm|scrape
+node/11115571905,The Burger's Priest,,,True,The Burger's Priest,burger,https://www.theburgerspriest.com/en/locations/ab/calgary/4600-130-ave-se,html,37.0,10.99,False,False,True,False,ESH,,2026-11-06,osm|scrape
+node/10650528069,Clay Pot,,,False,,chinese,https://www.claypotmcmahon.com/,html,86.0,18.99,True,False,True,False,BNF,Q1 (lowest),2026-11-06,osm|scrape
+node/5227076723,iyycburg,,,True,,burger,https://www.iyycburg.com/,none,,,True,True,True,False,HAY,Q2,2026-11-06,osm|scrape
+node/12101824685,Noodlebox,,,True,,asian,https://www.noodlebox.ca/alberta,none,,,,,,,ARB,Q3,2026-11-06,osm
+node/13294042549,Pita Pit,,,True,Pita Pit,pita,https://pitapit.ca/restaurants/macleod-trail/,none,,,False,False,False,False,KIN,Q1 (lowest),2026-11-06,osm|scrape
+node/9692014044,Peppino 17th Ave,,,True,Peppino Gourmet Foods,sandwich,https://peppinogourmet.com/,html,30.0,14.5,False,False,False,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+way/218184116,The Living Room,,,False,,,https://livingroomrestaurant.ca/,none,,,False,False,False,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/14124085402,Shibuya Izakaya Sushi Restaurant,,,False,,japanese,https://www.shibuyaizakaya.com/,none,,,False,False,False,False,SKW,,2026-11-05,osm|scrape
+node/821559919,Prime Time,,,False,,,https://primetimerestaurant.ca/,none,,,,,,,RAM,Q2,2026-11-06,osm
+node/4946539838,BeaverTails,,,False,,,https://beavertails.com/,none,,,,,,,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/4850235240,Mary Brown's,,,True,Mary Brown's,chicken,https://marybrowns.com/,none,,,False,False,False,False,HIF,,2026-11-06,osm|scrape
+node/13743543847,Memorial Drive Pizza & Donair,,,False,,pizza,https://www.memorialdrivepizza.ca/,none,,,,True,,,FHT,Q1 (lowest),2026-11-05,osm|scrape
+node/12198114293,VBurger,,,False,,burger,https://www.heyvburger.com/,pdf,,,,,,,LMR,Q1 (lowest),2026-11-06,osm|scrape
+node/13065987083,Delish Pizza Box,,,False,,pizza,https://delishpizzabox.ca,none,,,False,False,False,False,CAP,Q1 (lowest),2026-11-06,osm|scrape
+node/7684008263,Osmow's,,,True,Osmow's,mediterranean,https://mrosmow.com/,html,2.0,43.0,False,False,False,False,FLN,Q1 (lowest),2026-11-06,osm|scrape
+node/10587815220,Oodle Noodle,,,False,,noodle,https://www.oodlenoodle.ca/,none,,,True,False,True,False,BLN,Q1 (lowest),2026-11-05,osm|scrape
+node/12986094885,Rockwell Food + Taps,,,False,,,https://www.rockwellcalgary.com/,html,4.0,8.88,False,False,False,False,MLR,Q2,2026-11-06,osm|scrape
+node/14141057657,241 Pizza,,,True,241 Pizza,pizza,https://locations.241pizza.com/ll/CA/Alberta/Calgary/2515-50th-Avenue-South-East,none,,,,,,,VAF,,2026-11-06,osm|scrape
+node/6328373188,KFC,,,True,KFC,chicken,https://www.kfc.ca/restaurants/kfc-32nd-street/T1Y%206B9,none,,,,,,,HOR,,2026-11-06,osm
+node/4823764012,Fatburger,,,True,Fatburger,burger,https://www.fatburgercanada.com/locations/fatburger-macleodtrail/,pdf,,,False,False,True,False,FVI,,2026-11-05,osm|scrape
+node/296312881,The Keg,,,True,The Keg,steak_house,https://thekeg.com/en/locations/south-pointe,html,36.0,17.5,True,False,True,False,ESH,,2026-11-06,osm|scrape
+node/6333754624,Mucho Burrito,,,True,Mucho Burrito,mexican,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0075,none,,,,,,,DBC,,2026-11-06,osm|scrape
+way/218547215,Grazers,,,False,,,https://www.calgaryzoo.com/plan-your-visit/eat-shop-play/grazers-restaurant/,pdf,,,,,,,BRD,Q1 (lowest),2026-11-06,osm|scrape
+node/9643953982,Deagla,,,False,,kebab,https://deagla.ca/legacy/,none,,,,,,,LEG,Q3,2026-11-05,osm|scrape
+node/5487552472,Domino's,,,True,Domino's,pizza,https://pizza.dominos.ca/calgary-alberta-10111/,html,2.0,21.49,False,False,False,False,ARB,Q3,2026-11-06,osm|scrape
+node/196715426,Juree's Thai Place,,,False,,thai,http://www.thaiplacegroups.com/Restaurant3.html,none,,,,,,,HOU,Q4 (highest),2026-11-06,osm
+node/1093140755,The Cheesecake Cafe,,,False,,,https://www.cheesecakecafe.ca/calgary-restaurant.html,none,,,,,,,FVI,,2026-11-06,osm
+node/9581502464,Mucho Burrito,,,True,Mucho Burrito,mexican,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0063,none,,,,,,,ASP,Q4 (highest),2026-11-05,osm|scrape
+node/1093140819,Bagolac Saigon Lemongrass Grill,,,False,,,http://bagolacsaigon.com/bagolacsaigon.com.html,none,,,,,,,MNI,,2026-11-06,osm
+node/13421885429,Barcelos Flame Grilled Chicken,,,True,,chicken,https://barceloscanada.ca,none,,,False,True,False,False,CIA,,2026-11-06,osm|scrape
+node/4835763548,Fritou,,,True,,chicken,http://fritou.com/,html,5.0,5.0,False,False,False,False,CAN,Q3,2026-11-06,osm|scrape
+node/11541904830,Auttarote Thai Cuisine,,,False,,thai,https://www.auttarotethaicuisine.com/,html,0.0,,False,False,False,False,DNC,Q1 (lowest),2026-11-05,osm|scrape
+way/1422410874,Thaï Express,,,True,Thai Express,thai,https://thaiexpress.ca/location/north-hill-centre-ab/,pdf,,,False,False,False,False,HOU,Q4 (highest),2026-11-06,osm|scrape
+node/4418431711,Sushi Ninja,,,False,,sushi,https://www.sushininja.ca/,html,130.0,6.95,False,False,False,False,BRE,Q2,2026-11-06,osm|scrape
+node/3997766518,Famoso Neapolitan Pizzeria,,,True,,italian,https://famoso.ca/,none,,,False,False,False,False,CLI,Q1 (lowest),2026-11-06,osm|scrape
+way/409066870,A&W,,,True,A&W,burger,https://web.aw.ca/en/locations/1480/calgary/crowfoot-calgary,none,,,False,False,False,False,ARB,Q3,2026-11-05,osm|scrape
+node/11467189132,The Rooftop YYC,,,False,,italian,https://therooftop.ca,html,0.0,,False,False,True,False,DNC,Q1 (lowest),2026-11-06,osm|scrape
+way/23395283,Burger King,,,True,Burger King,burger,https://www.burgerking.ca/,none,,,False,False,False,False,ARB,Q3,2026-11-06,osm|scrape
+node/11562455659,DISTRICT48 Kitchen + Bar,,,False,,,https://www.marriott.com/en-us/hotels/yycap-courtyard-calgary-airport/dining/district48/,none,,,,,,,HOR,,2026-11-06,osm|scrape
+node/12837667116,Kukuruku Crispy Chicken,,,False,,chicken,https://www.kukurukuchicken.com/,none,,,,,,,BRE,Q2,2026-11-06,osm
+node/9748007726,Café du Centre,,,True,Café du Centre,coffee_shop,https://www.cafeducentre.ca/,none,,,,,,,CLI,Q1 (lowest),2026-11-06,osm
+way/273198390,Chili's,,,True,Chili's,mexican,https://www.chilis.com/EN/locations/Pages/LocationLanding.aspx?RestaurantId=701.060.0004&Tab=0&OnlineEnabled=False,none,,,,,,,NAW,,2026-11-06,osm
+way/567604256,Shiki Menya,,,False,,ramen,https://shikimenya.ca/,none,,,False,False,False,False,BRD,Q1 (lowest),2026-11-06,osm|scrape
+node/4946539837,Analog Coffee,,,True,,,https://www.analogcoffee.ca/,none,,,True,,,,BLN,Q1 (lowest),2026-11-05,osm|scrape
+node/1325777416,Pizza Hut,,,True,Pizza Hut,pizza,https://www.pizzahut.ca/,none,,,,,,,BLN,Q1 (lowest),2026-11-06,osm
+node/13744351634,D Spot Dessert Cafe,,,True,,dessert,https://dspotdessert.com/location/calgary-north-east,pdf,,,True,False,False,False,MRL,Q1 (lowest),2026-11-06,osm|scrape
+node/11347208883,Bono Coffee Roasters,,,False,,coffee_shop,https://bonocoffee.ca/,html,8.0,30.0,False,False,False,False,BRD,Q1 (lowest),2026-11-06,osm|scrape
+node/1587547407,A Taste of Saigon,,,False,,,https://www.atasteofsaigon.com/,none,,,False,False,False,False,RYV,,2026-11-05,osm|scrape
+node/13000914858,Social Grounds,,,False,,coffee_shop,https://www.socialgroundsyyc.ca/,none,,,,,,,OAK,Q3,2026-11-06,osm|scrape
+node/14170439165,Holy Grill,,,True,,burger,https://holygrill.ca/bankers-hall/,html,20.0,9.88,False,True,False,False,DNC,Q1 (lowest),2026-11-06,osm|scrape
+node/12153130062,Saigon Chef,,,False,,vietnamese,https://www.saigonchef.com/,none,,,False,False,False,False,SOV,Q1 (lowest),2026-11-06,osm|scrape
+node/14024746860,Baekban 1988,,,False,,korean,https://www.zomi.menu/shop/baekban,none,,,False,False,False,False,CHN,Q1 (lowest),2026-11-05,osm|scrape
+node/10600024599,Mitillini's Pizza and Steak House,,,False,,pizza,http://www.mitillinispizza.ca/,html,28.0,18.0,False,False,True,False,SIL,Q3,2026-11-06,osm|scrape
+node/7850439255,Deagla,,,False,,shawarma,https://www.deaglarestaurant.com/,none,,,,,,,FLI,,2026-11-06,osm|scrape
+node/4558770822,Tom's House of Pizza,,,True,,italian,https://www.tomshouseofpizza.com/,none,,,False,False,False,False,SOM,Q2,2026-11-06,osm|scrape
+way/1005424910,TiNi Vietnamese Restaurant,,,False,,vietnamese,https://tinirestaurant.ca/,html,165.0,17.5,False,False,True,False,SET,Q3,2026-11-05,osm|scrape
+node/6333738838,Papa John's,,,True,Papa John's,pizza,https://www.papajohns.com/,none,,,False,False,False,False,NOL,Q4 (highest),2026-11-06,osm|scrape
+node/13461756601,Karahi Boys,,,False,,indian,https://karahiboys.com/calgary,html,10.0,3.99,False,True,False,False,FAL,Q1 (lowest),2026-11-06,osm|scrape
+node/1791074370,Babylon Restaurant and Lounge,,,False,,kebab,http://www.babylonlounge.ca/,none,,,,,,,MAN,,2026-11-06,osm
+node/11908243306,A Touch of India,,,False,,indian,http://www.atouchofindiayyc.com/,html,18.0,12.0,True,False,True,False,GBK,Q2,2026-11-05,osm|scrape
+node/13189288218,Little Saigon Bistro,,,False,,vietnamese,https://www.littlesaigonbistro.com/,pdf,,,,,,,SAW,,2026-11-06,osm|scrape
+node/5721602246,Phil & Sebastian Coffee Roasters,,,True,,,https://philsebastian.com/pages/simmons,html,3.0,21.0,False,False,False,False,DNE,Q1 (lowest),2026-11-06,osm|scrape
+node/8495295747,Meltwich Food Co.,,,False,,burger,https://meltwich.com/location/calgary-17th-ave/,html,7.0,8.0,True,True,False,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/11563447510,Bono Coffee,,,False,,coffee_shop,https://bonocoffee.ca/,html,8.0,30.0,False,False,False,False,MNI,,2026-11-05,osm|scrape
+node/9920088976,The Attic Bar & Stage,,,False,,pizza,https://www.theatticyyc.ca/,pdf,,,True,False,False,False,ING,Q2,2026-11-06,osm|scrape
+node/1444036156,Golden Leaf Chinese Food,,,False,,chinese,https://www.goldenleafchineserestaurant.ca/,none,,,False,False,False,False,GLA,Q1 (lowest),2026-11-06,osm|scrape
+node/928685791,Sky 360,,,False,,,https://www.sky360.ca/,none,,,False,False,False,False,DNC,Q1 (lowest),2026-11-06,osm|scrape
+node/4752239988,Taj Mahal,,,False,,indian,https://www.tajmahal-calgary.com/,html,96.0,18.75,True,False,False,False,MAN,,2026-11-05,osm|scrape
+node/11563447525,Barrow Coffee Roasters,,,True,,coffee_shop,https://www.barrowespresso.com,none,,,,,,,DNC,Q1 (lowest),2026-11-06,osm|scrape
+node/963833165,Aji Ichiban Sushi,,,False,,,http://www.aji-ichiban.com,none,,,,,,,SUN,,2026-11-06,osm
+node/12884897719,Friends Cafe,,,False,,coffee_shop,https://friendscafeyyc.ca,html,65.0,5.95,False,False,False,False,VAR,Q2,2026-11-06,osm|scrape
+node/12801214955,Kim's Katsu,,,False,,japanese,https://kimskatsu.ca/,none,,,,,,,SSD,Q1 (lowest),2026-11-06,osm
+node/13317503233,Pizza Pizza,,,True,Pizza Pizza,pizza,https://www.sait.ca/about-sait/campus/dining-on-campus,none,,,False,False,False,False,HIL,Q3,2026-11-06,osm|scrape
+way/210647765,Tim Hortons,,,True,Tim Hortons,coffee_shop,https://www.timhortons.com/,none,,,False,False,False,False,SHI,,2026-11-06,osm|scrape
+node/7330229373,Booster Juice,,,True,Booster Juice,juice,https://boosterjuice.com/,pdf,,,,,,,GAW,Q4 (highest),2026-11-06,osm|scrape
+node/12113905339,Ramen Taka,,,False,,ramen,https://ramentakayyc.wordpress.com/,none,,,False,False,False,False,LMR,Q1 (lowest),2026-11-05,osm|scrape
+node/4768738333,Cafe Jindo,,,False,,,https://www.cafejindo.ca/,html,6.0,30.5,False,False,False,False,ACA,Q1 (lowest),2026-11-06,osm|scrape
+node/1444294915,Caesar's Steakhouse,,,False,,steak_house,http://www.caesarssteakhouse.com/home.htm,none,,,,,,,DNC,Q1 (lowest),2026-11-06,osm
+node/14138853314,August Moon,,,False,,chinese,https://www.augustmoon.ca/,none,,,False,False,False,False,HAY,Q2,2026-11-06,osm|scrape
+node/13198452387,Bella Roma,,,False,,pizza,https://bellaroma.ca/,html,1.0,11.0,False,False,False,False,LKV,Q4 (highest),2026-11-05,osm|scrape
+node/9545829052,Luxor Emporium Cafe,,,False,,,http://www.luxorcafe.ca/,none,,,,,,,DNC,Q1 (lowest),2026-11-06,osm
+node/11562455666,Aggudo Coffee,,,False,,,https://aggudoroasters.com/,html,5.0,27.99,False,False,False,False,SSD,Q1 (lowest),2026-11-06,osm|scrape
+node/2948822059,Belmont Diner,,,False,,breakfast,https://www.belmontdiner.com/locations/marda-loop,html,75.0,18.95,True,False,False,False,SOC,Q2,2026-11-06,osm|scrape
+node/5446943874,Monga Fried Chicken,,,False,,taiwanese,https://www.zomi.menu/shop/mongafriedchicken,html,7.0,10.99,False,False,False,False,DNC,Q1 (lowest),2026-11-05,osm|scrape
+node/12845006026,Ramen Ninja,,,False,,ramen,https://www.sushininja.ca/,html,130.0,6.95,False,False,False,False,BRE,Q2,2026-11-06,osm|scrape
+node/9772379093,Paros Real Greek,,,False,,greek,https://parosrealgreek.com/,pdf,,,,,,,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/777346032,Silver Dragon Restaurant,,,False,,chinese,https://www.silverdragoncalgary.com/,pdf,,,False,False,False,False,CHN,Q1 (lowest),2026-11-06,osm|scrape
+node/4783689233,Red Rock Pizza Express,,,False,,pizza,https://www.redrockpizzaexpress.com/,none,,,,,,,SHN,Q3,2026-11-05,osm|scrape
+node/13659784033,Veranda,,,False,,greek,https://verandayyc.com/,html,30.0,52.0,True,False,True,False,CUR,Q2,2026-11-06,osm|scrape
+way/274890978,Hayden Block,,,False,,smoked_meat,https://www.haydenblockyyc.com/,html,1.0,17.0,False,False,False,False,HIL,Q3,2026-11-06,osm|scrape
+node/14042069201,Yellow Chilli Cuisine of India,,,False,,indian,https://yellowchillicalgary.com/,none,,,,,,,HIW,Q2,2026-11-06,osm|scrape
+node/12247198013,Frida's Coffee Home,,,False,,,https://fridascoffeehome.ca/,none,,,,,,,DNW,Q1 (lowest),2026-11-05,osm|scrape
+node/4884484202,Mercato,,,False,,,https://www.mercatogourmet.com/restaurant.html,none,,,,,,,MIS,Q1 (lowest),2026-11-06,osm
+node/14029852022,Pizza Culture,,,False,,pizza,https://pizzacultureyyc.ca/,html,1.0,9.0,False,False,False,False,REN,Q2,2026-11-06,osm|scrape
+node/989006960,Ricky's,,,True,,,http://www.rickys-restaurants.com,none,,,,,,,SUN,,2026-11-06,osm
+node/5828001785,Blue Star Diner,,,False,,,https://www.bluestardiner.ca/,pdf,,,,,,,BRD,Q1 (lowest),2026-11-05,osm|scrape
+node/1379580332,Subway,,,True,Subway,sandwich,https://www.subway.com,none,,,,,,,MON,Q2,2026-11-06,osm
+node/12052335869,Mama Dessert,,,False,,dessert,https://mamadessert.com/,none,,,False,False,False,False,CHN,Q1 (lowest),2026-11-06,osm|scrape
+node/14056793798,Canadian Pizza Unlimited & Fried Chicken,,,False,,pizza,https://queenslanddrse.canadianpizzaunlimited.ca/,html,70.0,13.99,False,False,True,False,QLD,Q2,2026-11-06,osm|scrape
+node/10609198726,Phil & Sebastian Coffee Roasters,,,True,,,https://philsebastian.com/,html,9.0,24.7,False,False,False,False,GRE,Q1 (lowest),2026-11-05,osm|scrape
+node/2879998774,Subway,,,True,Subway,sandwich,https://restaurants.subway.com/canada/ab/calgary/141-crowfoot-way-nw-6,none,,,,,,,ARB,Q3,2026-11-06,osm|scrape
+node/1640230086,Michael's Pizza,,,False,,italian,https://michaelspizza.ca/,html,8.0,2.75,False,False,True,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/11286478148,Maven,,,False,,brunch,https://www.mavenyyc.ca/,none,,,,,,,BLN,Q1 (lowest),2026-11-06,osm
+node/9270916233,Regal Cat Café,,,False,,,https://www.regalcatcafe.com/,html,0.0,,True,False,True,False,HIL,Q3,2026-11-05,osm|scrape
+node/5277969342,Bro'Kin Yolk,,,True,Bro'kin Yolk,,https://brokinyolk.ca,pdf,,,False,False,False,False,EVN,Q4 (highest),2026-11-06,osm|scrape
+node/10557465354,Aida's Bistro,,,False,,lebanese,https://www.aidasbistro.ca/,pdf,,,,,,,MIS,Q1 (lowest),2026-11-06,osm|scrape
+way/1436968490,Strip Joint,,,False,,chicken,https://stripjointchicken.com/,none,,,,,,,DNE,Q1 (lowest),2026-11-06,osm|scrape
+node/5770748454,The Nash,,,False,,,https://www.thenashyyc.com/,none,,,False,False,False,False,ING,Q2,2026-11-05,osm|scrape
+node/9690103190,Edo Japan,,,True,Edo Japan,japanese,https://www.edojapan.com/,pdf,,,,,,,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/10561605921,South Block BBQ & Brewing Company,,,False,,burger,https://www.southblockbbq.com/,html,316.0,18.0,False,False,False,False,CLI,Q1 (lowest),2026-11-06,osm|scrape
+node/13099836725,Purlieu Bistro,,,False,,,https://www.purlieubistro.com/,none,,,,,,,OAK,Q3,2026-11-06,osm|scrape
+node/12312721540,Chicken on the Way,,,True,,chicken,http://www.chickenonthewaycalgary.ca/,none,,,False,False,False,False,HIL,Q3,2026-11-05,osm|scrape
+node/6983281094,Zaika Restaurant,,,False,,indian,https://www.zaikatheindiandelicacy.ca,none,,,,,,,ROY,Q4 (highest),2026-11-06,osm|scrape
+node/9692014031,Amato Gelato Cafe,,,False,,italian,https://www.amatogelatoalberta.com/,none,,,False,False,False,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/8832937508,Gate of India Calgary East Indian Restaurant,,,False,,indian,https://www.gateofindiacalgary.ca/,html,1.0,19.0,False,False,False,False,CHV,Q1 (lowest),2026-11-06,osm|scrape
+node/12960299664,Diner Deluxe,,,False,,burger,http://www.dinerdeluxe.com/,html,2.0,9.0,True,False,False,False,RIC,Q3,2026-11-05,osm|scrape
+way/153127156,Joey,,,True,Joey,regional,https://www.joeyrestaurants.com/location/joey-eau-claire,html,46.0,19.62,True,False,True,False,EAU,Q2,2026-11-06,osm|scrape
+node/1365042891,The Big Cheese Poutinerie,,,False,,poutine,https://mybigcheese.com/,none,,,,,,,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/13087299223,CeCe's Coffee,,,False,,,https://cecescoffee.ca/,html,0.0,,False,False,False,False,WHL,Q4 (highest),2026-11-06,osm|scrape
+node/5220597685,A&W,,,True,A&W,burger,https://aw.ca,none,,,True,False,False,False,EVN,Q4 (highest),2026-11-05,osm|scrape
+node/13741793747,Madurai Kitchen,,,False,,indian,https://maduraikitchen.ca/,html,106.0,15.99,False,False,False,True,MPK,Q1 (lowest),2026-11-06,osm|scrape
+node/300782744,The Canadian Brewhouse (Calgary Harvest Hills),,,False,,,http://www.thecanadianbrewhouse.com/,html,1.0,3.99,False,False,False,False,ABP,Q2,2026-11-06,osm|scrape
+node/10966465069,BURGERMESH,,,False,,burger,https://orders.dinetech.ca/burgermesh-kensington,html,103.0,11.99,False,False,False,False,SSD,Q1 (lowest),2026-11-06,osm|scrape
+node/12989374914,UNA Pizza + Wine,,,False,,italian,https://unapizzeria.com/,html,0.0,,True,False,True,False,UND,,2026-11-05,osm|scrape
+node/10266178244,The Alley,,,False,,bubble_tea,https://www.the-alley.ca/,pdf,,,,,,,UND,,2026-11-06,osm|scrape
+node/11586129908,Fatburger,,,True,Fatburger,burger,https://www.fatburgercanada.com/,none,,,False,False,False,False,COV,Q3,2026-11-06,osm|scrape
+node/12751645366,Rouge,,,False,,,https://www.rougecalgary.com/,html,1.0,125.0,False,False,False,False,ING,Q2,2026-11-06,osm|scrape
+node/13610329599,Banh Mi Boy,,,False,,vietnamese,https://banhmiboy.ca/,html,24.0,13.5,False,False,False,False,SOC,Q2,2026-11-05,osm|scrape
+node/11287227588,Pink Door Pizza,,,False,,pizza,https://www.pinkdoorpizza.com/,none,,,False,False,False,False,MCT,Q3,2026-11-06,osm|scrape
+node/4275400144,Centre Street Pita,,,False,,greek,https://Centrestreetpita.com,none,,,,,,,CRE,Q1 (lowest),2026-11-06,osm|scrape
+node/12256428470,Freshslice Pizza,,,True,Freshslice Pizza,pizza,https://www.freshslice.com/,html,4.0,21.0,False,False,False,False,HIL,Q3,2026-11-06,osm|scrape
+node/13644172331,Moose's,,,False,,burger,https://mooses.ca/,html,2.0,7.5,False,False,False,False,COL,Q3,2026-11-05,osm|scrape
+node/5307631127,St. James Corner,,,False,,,https://stjamescorner.ca/,html,2.0,6.0,False,False,False,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/12840971152,Pizza On Fire,,,False,,pizza,https://www.pizzaonfire.net/,none,,,,,,,OGD,Q1 (lowest),2026-11-06,osm|scrape
+way/276872497,Salt & Pepper,,,False,,mexican,https://saltnpepper.ca/,html,0.0,,True,False,False,False,BOW,Q1 (lowest),2026-11-06,osm|scrape
+node/13754191501,Horeb Restaurant,,,False,,african,https://www.horebrestaurant.com/,html,42.0,12.0,False,False,False,True,FRA,,2026-11-05,osm|scrape
+node/9794117293,Asadal,,,False,,korean,http://www.asadal.ca/,none,,,,,,,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/7015087637,Mucho Burrito,,,True,Mucho Burrito,mexican,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0077,none,,,,,,,MRL,Q1 (lowest),2026-11-06,osm|scrape
+node/1365077015,Hong Kong Garden Chinese Cuisine,,,False,,chinese,http://www.hongkonggardenrestaurant.ca/,none,,,,,,,SHN,Q3,2026-11-06,osm
+relation/19347948,Joey,,,True,Joey,regional,https://joeyrestaurants.com/location/joey-crowfoot,html,45.0,19.5,False,False,True,False,ARB,Q3,2026-11-05,osm|scrape
+node/4995514812,Fast-Lane Pizza,,,False,,pizza,https://www.fastlanepizza.com/,none,,,,,,,WIL,Q3,2026-11-06,osm
+node/14140944974,Jane Bond BBQ,,,False,,barbecue,https://janebondbbq.com/canyon-meadows/,html,11.0,3.75,False,False,False,False,LKB,Q4 (highest),2026-11-06,osm|scrape
+node/679513132,Waves Coffee House,,,True,Waves Coffee House,coffee_shop,https://wavescoffee.com,none,,,,,,,SPH,Q4 (highest),2026-11-06,osm
+node/4758986021,Native Tongues Taqueria,,,True,,mexican,https://www.nativetongues.ca/,none,,,True,False,False,False,BLN,Q1 (lowest),2026-11-05,osm|scrape
+node/13298684355,Chicking.YYC Ramen & Onigiri,,,False,,japanese,https://www.chickingyyc.ca/,pdf,,,,,,,TUX,Q2,2026-11-06,osm|scrape
+node/13388206011,La Viena Italian Restaurant,,,False,,italian,https://lavienaitalian.com/,html,106.0,20.0,False,False,False,False,MOP,Q3,2026-11-06,osm|scrape
+node/14236105810,Fraser & Fig,,,False,,,https://www.fraserandfig.com/,html,7.0,82.0,False,False,True,False,ALT,Q4 (highest),2026-11-06,osm|scrape
+node/11562459071,Cravings Bistro,,,False,,italian,https://cravingsmarketrestaurant.com/bistro/,html,66.0,10.25,True,False,True,False,DNC,Q1 (lowest),2026-11-05,osm|scrape
+node/13751430219,Uncle Fatih's Pizza,,,False,,pizza,https://unclefatih.com/,none,,,True,False,False,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/13278171801,Holy Grill,,,True,,burger,https://holygrill.ca/,none,,,True,True,False,False,PCK,,2026-11-06,osm|scrape
+node/13444825319,Chicago Deep Dish Pizza,,,True,,pizza,https://www.chicagodeepdishpizza.com/,html,24.0,24.64,False,False,False,False,HAY,Q2,2026-11-06,osm|scrape
+node/2948822057,Fresh Healthy Kitchen,,,False,,greek,https://www.freshcalgarymardaloop.com/,html,56.0,7.74,False,False,True,True,SOC,Q2,2026-11-05,osm|scrape
+node/9721663212,Taste of India,,,False,,indian,https://tasteofindia.ca/,none,,,,,,,SNA,Q1 (lowest),2026-11-06,osm|scrape
+node/1630928650,Five Guys,,,True,Five Guys,burger,https://www.fiveguys.com/,none,,,False,False,False,False,EFV,,2026-11-06,osm|scrape
+node/13068155572,District 5,,,False,,vietnamese,https://district5eats.ca/,none,,,False,False,False,False,BOW,Q1 (lowest),2026-11-06,osm|scrape
+node/300633242,Boston Pizza,,,True,Boston Pizza,pizza,https://bostonpizza.com/en/locations/memorial-drive.html,html,1.0,15.0,True,False,True,False,MER,,2026-11-05,osm|scrape
+node/10964241643,Buchanan's,,,False,,steak_house,http://buchanans.ca,html,32.0,26.0,False,False,False,False,EAU,Q2,2026-11-06,osm|scrape
+way/1338787104,Mazaj Lounge & Restaurant,,,False,,,https://www.mazajloungecalgary.com/,none,,,,,,,TUX,Q2,2026-11-06,osm|scrape
+node/1660083467,Redwater Rustic Grill,,,False,,,https://www.redwatergrille.com/bow-valley,none,,,,,,,DNC,Q1 (lowest),2026-11-06,osm
+node/12611270602,Savoy's South Indian Kitchen,,,False,,asian,https://savoys.ca/calgary/,none,,,,,,,WES,,2026-11-06,osm
+node/12547906420,Prairie Donair,,,False,,kebab,https://prairiedonair.com/,none,,,False,False,False,False,ARB,Q3,2026-11-06,osm|scrape
+node/196635243,Harvey's,,,True,Harvey's,burger,https://www.harveys.ca/en/locations/ab/calgary/3630-brentwood-rd-nw-unit-20,html,82.0,4.89,False,False,False,False,BRE,Q2,2026-11-06,osm|scrape
+node/12984549290,OPA! of Greece,,,True,,greek,https://opaofgreece.com/,none,,,False,False,False,False,SOC,Q2,2026-11-06,osm|scrape
+node/1538895166,Second Cup,,,True,Second Cup,coffee_shop,https://secondcup.com/en/location/braeside-shopping-centre/,none,,,False,False,False,False,BRA,Q2,2026-11-05,osm|scrape
+node/12954704277,Big Wing's,,,False,,wings,https://bigwingscalgary.ca/,none,,,,,,,BLN,Q1 (lowest),2026-11-06,osm
+node/12547898630,Calgary Momo House,,,False,,nepalese,https://www.calgarymomohouse.com/,html,61.0,14.9,True,False,False,False,ARB,Q3,2026-11-06,osm|scrape
+node/12058986882,Pho Huong Viet Vietnamese Noodle House,,,False,,vietnamese,https://phohuongviet17.com/,none,,,,,,,GDL,Q2,2026-11-06,osm|scrape
+node/4853683823,Philosafy Coffee,,,False,,coffee_shop,https://www.philosafy.com/,none,,,,,,,BLN,Q1 (lowest),2026-11-05,osm|scrape
+node/1158847518,Brewsters,,,False,,,https://brewsters.ca/locations/5519-53rd-street-s-e/,none,,,,,,,STD,,2026-11-06,osm
+node/4758985921,Cactus Club Cafe,,,True,Cactus Club Cafe,international,https://www.cactusclubcafe.com/location/stephen-avenue/,html,1.0,20.0,False,False,False,False,DNC,Q1 (lowest),2026-11-06,osm|scrape
+node/11406208169,Chipotle,,,True,Chipotle,mexican,https://chipotle.ca/,html,2.0,10.12,False,False,False,False,SUN,,2026-11-06,osm|scrape
+node/7192239894,Ibu,,,False,,indonesian,https://ibuyyc.com/,none,,,False,False,False,False,SOC,Q2,2026-11-06,osm|scrape
+node/4929645369,Mighty Mango,,,False,,chinese,http://mightymangorestaurant.com,html,6.0,31.95,False,False,False,False,MID,Q2,2026-11-06,osm|scrape
+node/14246983159,Basil Express,,,False,,vietnamese,https://basilexpress.ca/,none,,,,,,,SOC,Q2,2026-11-06,osm|scrape
+node/7836114830,Pelican Pier,,,False,,seafood,https://www.pelicanpier.ca/kitchen,none,,,,,,,NHV,Q2,2026-11-06,osm
+node/13114968892,South Street Burger,,,True,South Street Burger,burger,https://southstreetburger.com/locations/red-mile-calgary/,pdf,,,False,False,False,False,LMR,Q1 (lowest),2026-11-05,osm|scrape
+node/1036720870,Tim Hortons,,,True,Tim Hortons,coffee_shop,https://www.timhortons.com/,none,,,False,False,False,False,MCK,Q4 (highest),2026-11-06,osm|scrape
+node/12832513394,Tonic Kitchen & Bar,,,False,,burger,https://www.tonickitchen.ca/,html,74.0,9.25,False,False,True,False,ST2,,2026-11-06,osm|scrape
+way/27203891,Tim Hortons,,,True,Tim Hortons,coffee_shop,https://locations.timhortons.ca/en/ab/calgary/8338-18th-st-se/,none,,,,,,,RIV,Q3,2026-11-06,osm|scrape
+node/1445143391,The Samosa Factory,,,False,,indian,https://www.samosafactory.ca/,html,1.0,4.0,False,True,False,False,WES,,2026-11-05,osm|scrape
+node/4792471885,Pies Plus,,,False,,,https://piespluscafe.com/,none,,,False,False,False,False,LKB,Q4 (highest),2026-11-06,osm|scrape
+node/300621549,A&W,,,True,A&W,burger,https://web.aw.ca/en/locations/1323/Calgary/422-mcknight-boulevard-northeast,none,,,False,False,False,False,GRV,Q1 (lowest),2026-11-06,osm|scrape
+node/13115276745,Calcutta Cricket Club,,,False,,indian,https://www.calcuttacricketclub.com/,html,2.0,17.0,True,False,True,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/10557465353,Carino,,,False,,japanese,https://www.eatcarino.com/,none,,,False,False,False,False,MIS,Q1 (lowest),2026-11-05,osm|scrape
+node/13411858772,L'Olivo,,,False,,italian,https://www.lolivo.ca/,html,20.0,18.5,False,False,True,False,ING,Q2,2026-11-06,osm|scrape
+node/10695150077,D6 Tabletop Cafe,,,False,,burger,https://www.d6tabletopcafe.com,html,1.0,30.0,False,False,False,False,SAW,,2026-11-06,osm|scrape
+node/10145430104,Savona Pizzeria,,,False,,pizza,https://www.savonaspizza.ca/,none,,,,,,,CRE,Q1 (lowest),2026-11-06,osm|scrape
+way/107499159,lulu,,,False,,,https://www.lulubar.ca/,none,,,,,,,BLN,Q1 (lowest),2026-11-05,osm|scrape
+node/12432072604,Chine Hotpot & Noodles,,,False,,chinese,https://www.chinehotpot.com/,html,13.0,3.5,False,False,False,False,ACA,Q1 (lowest),2026-11-06,osm|scrape
+node/1116205523,Holy Grill,,,True,,burger,https://www.holygrill.ca/,none,,,,,,,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/12684831686,Great Canadian Pizza,,,True,,pizza,https://sait.greatcanadianpizza.net/,html,28.0,7.0,False,False,False,False,CAP,Q1 (lowest),2026-11-06,osm|scrape
+node/5615770210,Panago,,,True,Panago,pizza,https://www.panago.com/,html,2.0,29.93,True,False,False,False,LMR,Q1 (lowest),2026-11-05,osm|scrape
+node/13115276753,Leopold's Tavern,,,False,,,https://leopoldstavern.com/,none,,,False,False,False,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/9552319460,Mucho Burrito,,,True,Mucho Burrito,mexican,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0136,none,,,,,,,SGL,,2026-11-06,osm|scrape
+node/6058796434,Lotus Fine Indian Cuisine,,,False,,indian,https://lotusindianrestaurant.ca/,html,17.0,15.95,False,False,False,False,CHW,Q3,2026-11-06,osm|scrape
+node/9918296385,Freshii,,,True,Freshii,salad,https://www.freshii.com/,pdf,,,,,,,BLN,Q1 (lowest),2026-11-05,osm|scrape
+node/11562459073,Lusi Italian Kitchen & Market,,,False,,italian,https://www.lusiyyc.ca/,html,108.0,28.5,False,False,True,False,SHG,Q1 (lowest),2026-11-06,osm|scrape
+node/1010584162,Sushi Ai,,,False,,japanese,https://sushiaiyyc.ca/menu/,none,,,,,,,PAN,Q3,2026-11-06,osm|scrape
+way/1415151871,Wendy's,,,True,Wendy's,burger,https://locations.wendys.com/canada/ab/calgary/121-150-crowfoot-crescent-nw,none,,,,,,,ARB,Q3,2026-11-06,osm|scrape
+node/5442217321,Pho Hoai Vietnamese Noodle House,,,False,,vietnamese,https://pho-hoai-vietnamese.com/,html,4.0,13.25,False,False,False,False,CHN,Q1 (lowest),2026-11-05,osm|scrape
+node/1925925858,Subway,,,True,Subway,sandwich,https://world.subway.com/Countries/frmMenu.aspx?CC=CAN,none,,,,,,,SKR,Q2,2026-11-06,osm
+node/4772212764,Subway,,,True,Subway,sandwich,https://restaurants.subway.com/canada/ab/calgary/9737-macleod-trail-s,none,,,,,,,HAY,Q2,2026-11-06,osm|scrape
+node/1379423066,Samwon Garden K-BBQ,,,False,,korean,https://samwongarden.ca/,html,18.0,3.5,False,False,True,False,WIL,Q3,2026-11-06,osm|scrape
+node/4777408268,Cornerstone Music Cafe,,,False,,,https://www.cornerstonemusic.ca,pdf,,,True,False,True,False,DRG,Q2,2026-11-05,osm|scrape
+node/963801850,Milestones,,,True,Milestones,grill,https://www.milestonesrestaurants.com/location_map.php?id=35,none,,,,,,,VAR,Q2,2026-11-06,osm
+node/12308844617,Lazy Loaf & Kettle,,,False,,coffee_shop,https://lazyloafandkettle.com/,none,,,False,False,False,False,PKD,Q3,2026-11-06,osm|scrape
+node/13298179681,Namo Cafe & Bistro,,,False,,brunch,https://namocafebistro.com/,pdf,,,True,False,True,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/1752190811,Mucho Burrito,,,True,Mucho Burrito,mexican,https://locations.muchoburrito.com/en-ca/ab/calgary/MB0083,none,,,,,,,BLN,Q1 (lowest),2026-11-05,osm|scrape
+node/12981497106,Odd Sausage Plaza,,,False,,hot_dog,https://oddsausage.ca/,none,,,,,,,HIL,Q3,2026-11-06,osm|scrape
+node/8554964223,Dragon Pearl,,,False,,chinese,https://dragonpearl.ca/,none,,,,,,,ING,Q2,2026-11-06,osm|scrape
+way/1360288393,Tim Hortons,,,True,Tim Hortons,coffee_shop,https://www.timhortons.com/,none,,,False,False,False,False,WSP,Q4 (highest),2026-11-06,osm|scrape
+node/291960926,Great Taste Chinese,,,False,,chinese,http://greattastecalgary.com/,none,,,,,,,HUN,Q1 (lowest),2026-11-05,osm|scrape
+node/7914057503,Osteria Chef's Table,,,False,,italian,https://www.osteria.ca/,html,1.0,60.0,True,False,True,False,HIL,Q3,2026-11-06,osm|scrape
+way/1340199802,Edelweiss Village,,,False,,german,https://edelweissimports.com/,none,,,False,False,False,False,BNF,Q1 (lowest),2026-11-06,osm|scrape
+node/1444288009,Chez Nguyen,,,True,Chez Nguyen,vietnamese,https://cheznguyenrestaurant.ca/,none,,,False,False,False,False,BLN,Q1 (lowest),2026-11-06,osm|scrape
+node/4812776680,Pfanntastic Pannenkoek Haus,,,False,,crepe,https://www.dutchpancakes.ca/,none,,,,,,,NGM,Q3,2026-11-05,osm|scrape
+node/13897534490,Manna Korean Cuisine,,,False,,korean,https://mannayyc.ca/,html,15.0,5.0,False,False,True,False,RMT,Q2,2026-11-06,osm|scrape
+node/8793422205,Saigon Red Sky,,,False,,asian,https://www.saigon-red-sky.com/,none,,,,,,,BED,Q2,2026-11-06,osm|scrape
+node/11562459070,Congress Coffee Company,,,False,,coffee_shop,https://www.congresscoffeeyyc.com/,html,22.0,5.0,True,False,True,False,GRI,,2026-11-06,osm|scrape
+node/7192239906,Bell's Pizza,,,False,,pizza,https://bellspizza.ca/,html,17.0,13.99,False,False,False,False,SOC,Q2,2026-11-05,osm|scrape
+node/10050109967,Monki Breakfast & Bistro,,,False,,middle_eastern,https://www.monkibistro.ca/,html,1.0,25.0,False,False,True,False,ING,Q2,2026-11-06,osm|scrape
+node/12801214952,Tibet Kitchen,,,False,,tibetan,https://tibetkitchencalgary.ca/,html,3.0,5.0,False,False,False,False,SSD,Q1 (lowest),2026-11-06,osm|scrape
+node/12121266301,Pho VAN,,,False,,vietnamese,https://phovancalgary.com/,none,,,,,,,RYV,,2026-11-06,osm|scrape
+node/301299596,A&W,,,True,A&W,burger,https://web.aw.ca/en/locations/1569/calgary/university-of-calgary,none,,,False,False,False,False,UOC,,2026-11-05,osm|scrape
+node/13343498577,Mogouyan Hand Pulled Noodle,,,False,,noodle,https://www.mogouyannoodles.com/,pdf,,,,,,,FRA,,2026-11-06,osm|scrape
+node/10049738704,Chix Eggshop,,,False,,chicken,https://www.chixeggshop.com/,pdf,,,False,False,True,False,DNE,Q1 (lowest),2026-11-06,osm|scrape
+way/210901738,A+ Buffet Sushi Bar,,,False,,sushi,https://aplussushibar.com/,html,163.0,13.5,False,False,False,False,FVI,,2026-11-06,osm|scrape
+node/1668215140,Country Pizza,,,False,,pizza,http://countrypizzacalgary.com/,none,,,,,,,COU,Q2,2026-11-06,osm
+node/7981589472,Kingfisher,,,False,,,https://www.kingfisherseafood.net/,none,,,False,False,False,False,CHN,Q1 (lowest),2026-11-06,osm|scrape
+node/5866636304,Joey,,,True,Joey,regional,https://joeyrestaurants.com/location/joey-chinook,html,47.0,19.75,False,False,True,False,MEA,,2026-11-06,osm|scrape
+node/1660078986,Great Canadian Pizza,,,True,,pizza,https://greatcanadianpizza.net/,none,,,False,True,True,False,DNC,Q1 (lowest),2026-11-06,osm|scrape
+node/12566194232,Crystie's Coffee House and Bistro Inc.,,,False,,coffee_shop,https://crystiesbistro.com/,none,,,,,,,WWO,,2026-11-05,osm|scrape
+node/11563447509,Good Trade Coffee Company Crossroads Market,,,False,,coffee_shop,https://www.goodtrade.org,html,8.0,21.0,True,False,False,False,AYB,,2026-11-06,osm|scrape
+node/312096419,Cherry Inn,,,False,,chinese,https://www.cherryinn.ca/,html,43.0,14.5,False,False,True,False,HUN,Q1 (lowest),2026-11-06,osm|scrape
+node/10288645756,Golden Dragon Hot Pot,,,False,,chinese,https://goldendragonhotpot.com/,none,,,,True,,,BRE,Q2,2026-11-06,osm|scrape
+node/8795934729,Tokyo Street Market,,,False,,japanese,https://tokyostreetmarket.com/,none,,,,,,,CRE,Q1 (lowest),2026-11-05,osm|scrape
+way/26819124,National,,,False,,regional,https://www.ntnl.ca/national-westhills/home-ntnlwest,none,,,,,,,SIG,Q3,2026-11-06,osm
+way/541188847,Subway,,,True,Subway,sandwich,https://www.subway.com/,none,,,,,,,CRA,Q4 (highest),2026-11-06,osm

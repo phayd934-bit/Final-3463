@@ -1,0 +1,47 @@
+﻿item_name,price,pdf_page,review_status,verified_item_name,verified_price,note
+Beef SauSage,17.0,2,include,Beef Sausages,17.00,
+Beef SHAWArIMA,17.0,4,include,Beef Shawarma Sandwich,17.00,
+Beef Shawarma,24.0,6,include,Beef Shawarma Large Plate,24.00,
+Birds N@St cccccccccccoccocececcccrccccecersreceeec,8.0,7,include,Birds Nest,8.00,
+Broiled Lamb Chops,40.0,6,include,Broiled Lamb Chops,40.00,
+Cafe Blaine,4.0,7,exclude_beverage,,,Cafe Blanc
+Cheese Plate,17.0,2,include,Cheese Plate,17.00,
+CHICKEN SHAWAPIMA,17.0,4,include,Chicken Shawarma Sandwich,17.00,
+Chicken Shawarma,24.0,6,include,Chicken Shawarma Large Plate,24.00,
+Cold VEggie,6.0,7,include,Cold Veggies,6.00,
+COUSCOUS eesssssssssssssseseeceeessenennenennussnaananeeee,6.0,7,include,Couscous,6.00,
+Curried LAMD,32.0,3,include,Curried Lamb Couscous,32.00,
+Daw00d Basha,28.0,3,include,Dawood Basha Couscous,28.00,
+Falafel,23.0,6,include,Falafel Large Plate,23.00,
+Feta Cheese cesssssnsessssessnsenssstsseeesesetset,8.0,7,include,Feta Cheese,8.00,
+Fish Ha'ra,38.0,6,include,Fish Ha’ra,35.00,Price corrected against the PDF
+Fried HalloUM Cheese,9.0,2,include,Fried Halloum Cheese,9.00,
+Gaarlic Prawns,17.0,2,include,Garlic Prawns,17.00,
+Garlic Paste,4.0,7,include,Garlic Paste,4.00,
+Grape LO AVES,14.0,2,include,Grape Leaves,14.00,
+Grilled CHeOSC,17.0,4,include,Grilled Cheese Sandwich,17.00,
+Grilled CHICKEN,17.0,4,include,Grilled Chicken Sandwich,17.00,
+Hot VeOQQie esesottnessenersnenetaetatenetneses,8.0,7,include,Hot Veggies,8.00,
+Héli Sided,55.0,5,include,Deli Board,55.00,
+KAGE coors,8.0,7,exclude_unclear,,,Possible Knafi but the OCR name is too unclear to use confidently
+KASHtaliey rnnnnnnnnnanninnnnnnnann,7.0,7,include,Kashtaliey,7.00,
+LAMD Kabob,18.0,4,include,Lamb Kabob Sandwich,18.00,
+Majdool Cheese,7.0,7,include,Majdool Cheese,7.00,
+Mix€d OLIVES eesssssssssesssnmnsssssnnsnsssseeeeeneees,8.0,7,include,Mixed Olives,8.00,
+Orange Blossom LeMonade,5.0,7,exclude_beverage,,,Orange Blossom Lemonade
+"Organic Artisan Teas (Nelson, BC)",5.0,7,exclude_beverage,,,Organic Artisan Teas
+PARA,3.0,7,exclude_unclear,,,Possible Pita but the OCR name is too unclear to use confidently
+PHO QTIMO,5.0,7,exclude_unclear,,,Possible Pellegrino but the OCR name is too unclear to use confidently
+Prawns,33.0,6,include,Prawns,33.00,
+Roasted Potatoes ersten,6.0,7,include,Roasted Potatoes,6.00,
+Spinach and Lentil,9.0,3,include,Spinach and Lentil Soup (lower-priced option),9.00,
+SQUIC,17.0,2,include,Squid,17.00,
+SUS a cle),17.0,4,exclude_unclear,,,Possible Shish Tawook sandwich but the OCR name is too unclear to use confidently
+Tabbouli,17.0,3,include,Tabbouli (lower-priced option),17.00,
+The (MOUB,17.0,4,include,The MOUH Sandwich,17.00,
+The Griginal,60.0,5,include,The Original Share Plate,60.00,
+The Séafiid,62.0,5,include,The Seafood Share Plate,62.00,
+The Veggié,57.0,5,include,The Veggie Share Plate,57.00,
+The ‘Ot er SOUP,9.0,3,include,The Other Soup (lower-priced option),9.00,
+Veggie Delight,24.0,6,include,Veggie Delight,24.00,
+Yoghurt Lamb Chops,40.0,6,include,Yoghurt Lamb Chops,40.00,
